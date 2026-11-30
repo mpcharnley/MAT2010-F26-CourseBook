@@ -2692,6 +2692,114 @@ var ptx_lunr_docs = [
   "body": "  Set up a limit and sum to determine the area under the graph of over the interval .   "
 },
 {
+  "id": "notes-week-14",
+  "level": "1",
+  "url": "notes-week-14.html",
+  "type": "Section",
+  "number": "",
+  "title": "Week 14",
+  "body": " Week 14   This is an outline of the topics we covered in Week 14 of the semester, from November 30 to December 4.    Monday 11\/30     Define the definite integral as a limit of sums of areas of rectangles.    Establish properties of definite integrals by representing them as areas under a curve.       Areas Under Curves  Last time, we started discussing approximating areas under curves using sums of rectangles.       Write out a sum to approximate the area under the graph of on using a right Riemann sum with 8 rectangles.       Physical Applications  We can also think about this type of sum in terms of velocity and distance.      General Formula for Riemann Sums  If we tie all of these together, what can we get for a general formula for this situation? We will look at the simplest case where we always take equally spaced rectangles and right endpoints for height.      Exact Area  These are all approximations to the area. How do we get the actual area under the curve?       Set up a limit and sum to determine the area under the graph of over the interval .       The Definite Integral  Since this limit and sum are so useful, we give them a different symbol and name.    The defininte integral of the function over is       Some important facts about the definite integral:      Let the graph of be given in the graph below. Compute .     g(x) = -2*x  h(x)=-sqrt(1-(x-1)^2)  f(x)=x-2                Properties of the Definite Integral  All of these properties can be proven from the definition, but it's much easier to think about them in terms of areas.          Compute each of the following.                     Properties involving Bounds of Integrations  These next properties involve changing the limits of integration.       If and , find .        If , and , find .       Comparison Properties  The last properties come from the fact that a taller function will contain a larger area under it.       Estimate the integral .        Find a lower and upper bound for .       Tuesday 12\/1     Express properties of definite integrals in terms of areas.    Use limits to evaluate definite integrals.       Properties of Sums  In order to use limits of sums to evaluate definite integrals (which we will only be doing today, more on that tomorrow), we need some properties of sums and sigma notation. All of these come from the fact that sigma notation is just addition.      "
+},
+{
+  "id": "notes-week-14-3-2",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Define the definite integral as a limit of sums of areas of rectangles.    Establish properties of definite integrals by representing them as areas under a curve.    "
+},
+{
+  "id": "notes-week-14-3-4-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-4-1",
+  "type": "Example",
+  "number": "239",
+  "title": "",
+  "body": "  Write out a sum to approximate the area under the graph of on using a right Riemann sum with 8 rectangles.   "
+},
+{
+  "id": "notes-week-14-3-8-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-8-1",
+  "type": "Example",
+  "number": "240",
+  "title": "",
+  "body": "  Set up a limit and sum to determine the area under the graph of over the interval .   "
+},
+{
+  "id": "def-definite-integral",
+  "level": "2",
+  "url": "notes-week-14.html#def-definite-integral",
+  "type": "Definition",
+  "number": "241",
+  "title": "",
+  "body": "  The defininte integral of the function over is   "
+},
+{
+  "id": "notes-week-14-3-11-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-11-1",
+  "type": "Example",
+  "number": "242",
+  "title": "",
+  "body": "  Let the graph of be given in the graph below. Compute .     g(x) = -2*x  h(x)=-sqrt(1-(x-1)^2)  f(x)=x-2            "
+},
+{
+  "id": "notes-week-14-3-13-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-13-1",
+  "type": "Example",
+  "number": "243",
+  "title": "",
+  "body": "  Compute each of the following.                 "
+},
+{
+  "id": "notes-week-14-3-15-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-15-1",
+  "type": "Example",
+  "number": "244",
+  "title": "",
+  "body": "  If and , find .   "
+},
+{
+  "id": "notes-week-14-3-16-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-16-1",
+  "type": "Example",
+  "number": "245",
+  "title": "",
+  "body": "  If , and , find .   "
+},
+{
+  "id": "notes-week-14-3-18-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-18-1",
+  "type": "Example",
+  "number": "246",
+  "title": "",
+  "body": "  Estimate the integral .   "
+},
+{
+  "id": "notes-week-14-3-19-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-3-19-1",
+  "type": "Example",
+  "number": "247",
+  "title": "",
+  "body": "  Find a lower and upper bound for .   "
+},
+{
+  "id": "notes-week-14-4-2",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Express properties of definite integrals in terms of areas.    Use limits to evaluate definite integrals.    "
+},
+{
   "id": "wksht-sine-x-over-x",
   "level": "1",
   "url": "wksht-sine-x-over-x.html",
@@ -3583,6 +3691,96 @@ var ptx_lunr_docs = [
   "body": "  I want to build a rectangular display case to be mounted on the wall. The front should be made of glass, which costs $5 per square foot. The sides will be made of wood, costing $1 per square foot, and the back will be reinforced at a cost of $2 per square foot. Assume that I need the display case to be exactly 2 feet deep. What are the dimensions of the largest case (by volume) that I can make with $240?   Hint: The cost is the constraint that you need here. Set up an equation for the cost based on the dimensions of the display case.   "
 },
 {
+  "id": "wksht-integral-riemann-sum",
+  "level": "1",
+  "url": "wksht-integral-riemann-sum.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Definite Integrals from Riemann Sums",
+  "body": " Definite Integrals from Riemann Sums     Dates  Assigned Date: November 30, 2026  Due Date: December 9, 2026   Objective  In this assignment, you will work through the process of finding a definite integral as the limit of Riemann sums. This is a tedious process, but the goal is that by walking through it you can see how the limit involved gives the area under the curve and shows why these calculations are useful. We'll have a better way to find these areas after discussing the Fundamental Theorem of Calculus, but as of now, this is what we have. You will complete and turn in the entire worksheet to Canvas.        Activity  For this activity, we will use limits to compute , which represents the area under the graph of over the interval .  Recall that the general formula for a definite integral in the book is where . This formula assumes that you have evenly-sized rectangles and use right endpoints for the height.    Actual Area       f(x) = x^2 + 3*x         4 rectangles       f(x) = x^2 + 3*x         8 rectangles       f(x) = x^2 + 3*x              On the graph in , shade in the area that we are trying to compute with .      First, we will approximate this area using a Riemann sum with 4 evenly-sized rectangles, using the right endpoints for the height. This means we want to take in the formula above.     If , what is ? How wide are the rectangles for this situation?      Write out a list of the  -values that you will plug in to determine the height. Using , determine a formula for , the right endpoint of the th rectangle.      On the graph in , draw and lightly shade these four rectangles in their appropriate positions on the graph. Will the answer you get from this total area be larger or smaller than the actual area under the curve?      Write out a sum that computes the total area of these rectangles. You should write this sum first as where you will fill in numbers for the and , and then you can evaluate at each of the points and compute the total value.         Next, we will approximate this area using a Riemann sum with 8 evenly-sized rectangles, using the right endpoints for the height. This means we want to take in the formula above.     If , what is ? How wide are the rectangles for this situation?      Write out a list of the  -values that you will plug in to determine the height. Using , determine a formula for , the right endpoint of the th rectangle.      On the graph in , draw and lightly shade these eight rectangles in their appropriate positions on the graph. Will the answer you get from this total area be larger or smaller than the actual area under the curve?      Write out a sum that computes the total area of these rectangles. You should write this sum first as where you will fill in the formula for and the number for . Then, you can write this sum out long-hand, writing the individual number in for each , and finally you can evaluate at each of the points and compute the total value.         Now, we want to set this up for a general number of rectangles . This means we won't be able to get a value right away, but can set up an expression that will help us get there later. It will follow the same processes as the previous versions.     If , what is ? How wide are the rectangles for this situation?      Write out a list of the first three -values that you will plug in to determine the height. Using , determine a formula for , the right endpoint of the th rectangle. This formula should work for all from to .      Write out a sum that computes the total area of these rectangles. You should reference for how this sum should be set up. In that formula, you should leave the function as a letter, but plug in the formulas that you just found for and .      As a last step for this part, we want to use the formula that we have for to get a sum that we can evaluate. Plug the formula that you got for into to get a sum expression that we can work with. Make sure you have parentheses as needed.         Now, we want to simplify the sum from the previous problem. To do so, we'll need some summation formulas: . Our goal with this process is to manipulate the expression so that it no longer has any summation symbols in it and only depends on (not ). Note: If you've been working in the packet so far, you'll want to move to separate paper for this part. There's definitely not enough space here.     Take your summation expression from the previous part and distribute out as much as you can. Distribute the squared to everything it is attached to, distribute the to everything, and move the to the right of each term. Your goal here should be something like where the are a combination of numbers and that do not involve .      Since the notation is addition, we know that we can split it up across addition, and can factor out constants, namely as long as does not depend on . (In this case, is allowed to involve , which it will). Combine these two ideas to convert this expression to something of the form where the are a combination of numbers and that do not involve .      Apply the formulas in to replace the summations in your previous step with formulas depending only on . You can simplify a bit if you want here but you do not have to.       Now, the last step in this process is to compute the actual area under the curve.     In , the actual area is defined as the limit as of the sum. In the last problem, we manipulated the sum to only depend on , which means we can take this limit. What value do we get here for the actual area under the curve? ( Hint: Think about horizontal asyptotes.)      Compare this answer to the approximate areas you got for 4 and 8 rectangles. Was your assumption correct as to if the approximate areas were too big or too small?      "
+},
+{
+  "id": "wksht-definite-int-sketch-one-fig",
+  "level": "2",
+  "url": "wksht-integral-riemann-sum.html#wksht-definite-int-sketch-one-fig",
+  "type": "Figure",
+  "number": "315",
+  "title": "",
+  "body": " Actual Area       f(x) = x^2 + 3*x       "
+},
+{
+  "id": "wksht-definite-int-sketch-two-fig",
+  "level": "2",
+  "url": "wksht-integral-riemann-sum.html#wksht-definite-int-sketch-two-fig",
+  "type": "Figure",
+  "number": "316",
+  "title": "",
+  "body": " 4 rectangles       f(x) = x^2 + 3*x       "
+},
+{
+  "id": "wksht-definite-int-sketch-three-fig",
+  "level": "2",
+  "url": "wksht-integral-riemann-sum.html#wksht-definite-int-sketch-three-fig",
+  "type": "Figure",
+  "number": "317",
+  "title": "",
+  "body": " 8 rectangles       f(x) = x^2 + 3*x       "
+},
+{
+  "id": "wksht-integral-riemann-sum-4-1",
+  "level": "2",
+  "url": "wksht-integral-riemann-sum.html#wksht-integral-riemann-sum-4-1",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  On the graph in , shade in the area that we are trying to compute with .   "
+},
+{
+  "id": "wksht-integral-riemann-sum-4-2",
+  "level": "2",
+  "url": "wksht-integral-riemann-sum.html#wksht-integral-riemann-sum-4-2",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  First, we will approximate this area using a Riemann sum with 4 evenly-sized rectangles, using the right endpoints for the height. This means we want to take in the formula above.     If , what is ? How wide are the rectangles for this situation?      Write out a list of the  -values that you will plug in to determine the height. Using , determine a formula for , the right endpoint of the th rectangle.      On the graph in , draw and lightly shade these four rectangles in their appropriate positions on the graph. Will the answer you get from this total area be larger or smaller than the actual area under the curve?      Write out a sum that computes the total area of these rectangles. You should write this sum first as where you will fill in numbers for the and , and then you can evaluate at each of the points and compute the total value.    "
+},
+{
+  "id": "wksht-integral-riemann-sum-5-1",
+  "level": "2",
+  "url": "wksht-integral-riemann-sum.html#wksht-integral-riemann-sum-5-1",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Next, we will approximate this area using a Riemann sum with 8 evenly-sized rectangles, using the right endpoints for the height. This means we want to take in the formula above.     If , what is ? How wide are the rectangles for this situation?      Write out a list of the  -values that you will plug in to determine the height. Using , determine a formula for , the right endpoint of the th rectangle.      On the graph in , draw and lightly shade these eight rectangles in their appropriate positions on the graph. Will the answer you get from this total area be larger or smaller than the actual area under the curve?      Write out a sum that computes the total area of these rectangles. You should write this sum first as where you will fill in the formula for and the number for . Then, you can write this sum out long-hand, writing the individual number in for each , and finally you can evaluate at each of the points and compute the total value.    "
+},
+{
+  "id": "wksht-integral-riemann-sum-6-1",
+  "level": "2",
+  "url": "wksht-integral-riemann-sum.html#wksht-integral-riemann-sum-6-1",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  Now, we want to set this up for a general number of rectangles . This means we won't be able to get a value right away, but can set up an expression that will help us get there later. It will follow the same processes as the previous versions.     If , what is ? How wide are the rectangles for this situation?      Write out a list of the first three -values that you will plug in to determine the height. Using , determine a formula for , the right endpoint of the th rectangle. This formula should work for all from to .      Write out a sum that computes the total area of these rectangles. You should reference for how this sum should be set up. In that formula, you should leave the function as a letter, but plug in the formulas that you just found for and .      As a last step for this part, we want to use the formula that we have for to get a sum that we can evaluate. Plug the formula that you got for into to get a sum expression that we can work with. Make sure you have parentheses as needed.    "
+},
+{
+  "id": "wksht-integral-riemann-sum-7-1",
+  "level": "2",
+  "url": "wksht-integral-riemann-sum.html#wksht-integral-riemann-sum-7-1",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  Now, we want to simplify the sum from the previous problem. To do so, we'll need some summation formulas: . Our goal with this process is to manipulate the expression so that it no longer has any summation symbols in it and only depends on (not ). Note: If you've been working in the packet so far, you'll want to move to separate paper for this part. There's definitely not enough space here.     Take your summation expression from the previous part and distribute out as much as you can. Distribute the squared to everything it is attached to, distribute the to everything, and move the to the right of each term. Your goal here should be something like where the are a combination of numbers and that do not involve .      Since the notation is addition, we know that we can split it up across addition, and can factor out constants, namely as long as does not depend on . (In this case, is allowed to involve , which it will). Combine these two ideas to convert this expression to something of the form where the are a combination of numbers and that do not involve .      Apply the formulas in to replace the summations in your previous step with formulas depending only on . You can simplify a bit if you want here but you do not have to.    "
+},
+{
+  "id": "wksht-integral-riemann-sum-7-2",
+  "level": "2",
+  "url": "wksht-integral-riemann-sum.html#wksht-integral-riemann-sum-7-2",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  Now, the last step in this process is to compute the actual area under the curve.     In , the actual area is defined as the limit as of the sum. In the last problem, we manipulated the sum to only depend on , which means we can take this limit. What value do we get here for the actual area under the curve? ( Hint: Think about horizontal asyptotes.)      Compare this answer to the approximate areas you got for 4 and 8 rectangles. Was your assumption correct as to if the approximate areas were too big or too small?    "
+},
+{
   "id": "handout-trig",
   "level": "1",
   "url": "handout-trig.html",
@@ -3596,7 +3794,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-trig.html#handout-trig-2-3-2-2",
   "type": "Table",
-  "number": "306",
+  "number": "318",
   "title": "Special Angles of Trigonometric Functions",
   "body": " Special Angles of Trigonometric Functions                   Undefined       Undefined       "
 },
