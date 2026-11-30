@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet component = "cur" xml:id = "wksht-integral-riemann-sum" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Definite Integrals from Riemann Sums</title>
+
+    <introduction>
+        <p>
+            <ul>
+                <li><title>Dates</title>
+                    <p>Assigned Date: November 30, 2026</p>
+                    <p>Due Date: December 9, 2026</p>
+                </li>
+                <li><title>Objective</title>
+                    <p>
+                        In this assignment, you will work through the process of finding a definite integral as the limit of Riemann sums. This is a tedious process, but the goal is that by walking through it you can see how the limit involved gives the area under the curve and shows why these calculations are useful. We'll have a better way to find these areas after discussing the Fundamental Theorem of Calculus, but as of now, this is what we have. You will complete and turn in the entire worksheet to Canvas.
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </introduction>
+
+<page>
+<paragraphs>
+    <title>Activity</title>
+       
+<p>
+    For this activity, we will use limits to compute
+    <md>
+        \int_{0}^4 x^2 + 3x \ dx
+    </md>, which represents the area under the graph of <m>f(x) = x^2 + 3x</m> over the interval <m>[0,4]</m>.
+    
+</p>
+
+<p>
+    Recall that the general formula for a definite integral in the book is
+    <md number="yes" xml:id="wksht-definite-int-def">
+        \int_a^b f(x)\ dx = \lim_{n\rightarrow \infty} \sum_{k=1}^n f(x_k) \Delta x
+    </md> where
+    <md number="yes" xml:id="wksht-int-param-def">
+        \Delta x = \frac{b-a}{n} \qquad x_k = a + k \Delta x = a + k\left(\frac{b-a}{n}\right)
+    </md>. This formula assumes that you have evenly-sized rectangles and use right endpoints for the height.
+    
+    
+</p>
+
+<sidebyside widths="30% 30% 30%">
+<figure xml:id="wksht-definite-int-sketch-one-fig">
+    <caption>Actual Area</caption>
+    <image width="60%">
+            <prefigure xmlns="https://prefigure.org"
+             label="wksht-definite-int-sketch-one">
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+          <coordinates bbox="[-1,-5,5,30]">
+          <grid-axes xlabel="x" ylabel="y"/>
+            <definition> f(x) = x^2 + 3*x </definition>
+            <graph function="f"/>
+  </coordinates>
+</diagram>
+  </prefigure>
+</image>
+</figure>
+<figure xml:id="wksht-definite-int-sketch-two-fig">
+    <caption>4 rectangles</caption>
+    <image width="60%">
+            <prefigure xmlns="https://prefigure.org"
+             label="wksht-definite-int-sketch-two">
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+          <coordinates bbox="[-1,-5,5,30]">
+          <grid-axes xlabel="x" ylabel="y"/>
+            <definition> f(x) = x^2 + 3*x </definition>
+            <graph function="f"/>
+  </coordinates>
+</diagram>
+  </prefigure>
+</image>
+</figure>
+<figure xml:id="wksht-definite-int-sketch-three-fig">
+    <caption>8 rectangles</caption>
+    <image width="60%">
+            <prefigure xmlns="https://prefigure.org"
+             label="wksht-definite-int-sketch-three">
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+          <coordinates bbox="[-1,-5,5,30]">
+          <grid-axes xlabel="x" ylabel="y"/>
+            <definition> f(x) = x^2 + 3*x </definition>
+            <graph function="f"/>
+  </coordinates>
+</diagram>
+  </prefigure>
+</image>
+</figure>
+</sidebyside>
+</paragraphs>
+</page>
+
+<page>
+    <exercise>
+        <statement>
+            <p>
+                On the graph in <xref ref="wksht-definite-int-sketch-one-fig"/>, shade in the area that we are trying to compute with <md>
+                    \int_0^4 x^2 + 3x\ dx
+                </md>.
+            </p>
+        </statement>
+    </exercise>
+
+<exercise>
+    <introduction>
+        <p>
+            First, we will approximate this area using a Riemann sum with 4 evenly-sized rectangles, using the right endpoints for the height. This means we want to take <m>n=4</m> in the formula above.
+        </p>
+    </introduction>
+    <task workspace="0.5in">
+        <statement>
+            <p>
+                If <m>n=4</m>, what is <m>\Delta x</m>? How wide are the rectangles for this situation?
+            </p>
+        </statement>
+    </task>
+    <task workspace="1.5in">
+        <statement>
+            <p>
+                Write out a list of the <m>4</m> <m>x</m>-values that you will plug in to determine the height. Using <xref ref="wksht-int-param-def"/>, determine a formula for <m>x_k</m>, the right endpoint of the <m>k</m>th rectangle.
+            </p>
+        </statement>
+    </task>
+    <task workspace="0.5in">
+        <statement>
+            <p>
+                On the graph in <xref ref="wksht-definite-int-sketch-two-fig"/>, draw and lightly shade these four rectangles in their appropriate positions on the graph. Will the answer you get from this total area be larger or smaller than the actual area under the curve?
+            </p>
+        </statement>
+    </task>
+    <task workspace="2in">
+        <statement>
+            <p>
+                Write out a sum that computes the total area of these rectangles. You should write this sum first as 
+                <md>
+                    f(x_1) \cdot \Delta x + f(x_2) \cdot \Delta x+ f(x_3) \cdot \Delta x+f(x_4) \cdot \Delta x
+                </md> where you will fill in numbers for the <m>x_k</m> and <m>\Delta x</m>, and then you can evaluate <m>f</m> at each of the points and compute the total value.
+                
+            </p>
+        </statement>
+    </task>
+</exercise>
+
+</page>
+<page>
+
+<exercise>
+    <introduction>
+        <p>
+            Next, we will approximate this area using a Riemann sum with 8 evenly-sized rectangles, using the right endpoints for the height. This means we want to take <m>n=8</m> in the formula above.
+        </p>
+    </introduction>
+    <task workspace="0.5in">
+        <statement>
+            <p>
+                If <m>n=8</m>, what is <m>\Delta x</m>? How wide are the rectangles for this situation?
+            </p>
+        </statement>
+    </task>
+    <task workspace="1.5in">
+        <statement>
+            <p>
+                Write out a list of the <m>8</m> <m>x</m>-values that you will plug in to determine the height. Using <xref ref="wksht-int-param-def"/>, determine a formula for <m>x_k</m>, the right endpoint of the <m>k</m>th rectangle.
+            </p>
+        </statement>
+    </task>
+    <task workspace="0.5in">
+        <statement>
+            <p>
+                On the graph in <xref ref="wksht-definite-int-sketch-three-fig"/>, draw and lightly shade these eight rectangles in their appropriate positions on the graph. Will the answer you get from this total area be larger or smaller than the actual area under the curve?
+            </p>
+        </statement>
+    </task>
+    <task workspace="2in">
+        <statement>
+            <p>
+                Write out a sum that computes the total area of these rectangles. You should write this sum first as 
+                <md>
+                    \sum_{k=1}^8 f(x_k) \Delta x
+                </md> where you will fill in the formula for <m>x_k</m> and the number for <m>\Delta x</m>. Then, you can write this sum out long-hand, writing the individual number in for each <m>x_k</m>, and finally you can evaluate <m>f</m> at each of the points and compute the total value.
+                
+            </p>
+        </statement>
+    </task>
+</exercise>
+
+</page>
+<page>
+
+<exercise>
+    <introduction>
+        <p>
+            Now, we want to set this up for a general number of rectangles <m>N</m>. This means we won't be able to get a value right away, but can set up an expression that will help us get there later. It will follow the same processes as the previous versions.
+        </p>
+    </introduction>
+    <task workspace="0.5in">
+        <statement>
+            <p>
+                If <m>n=N</m>, what is <m>\Delta x</m>? How wide are the rectangles for this situation?
+            </p>
+        </statement>
+    </task>
+    <task workspace="1.5in">
+        <statement>
+            <p>
+                Write out a list of the first three <m>x</m>-values that you will plug in to determine the height. Using <xref ref="wksht-int-param-def"/>, determine a formula for <m>x_k</m>, the right endpoint of the <m>k</m>th rectangle. This formula should work for all <m>k</m> from <m>1</m> to <m>N</m>.
+            </p>
+        </statement>
+    </task>
+    <task workspace="3in">
+        <statement>
+            <p>
+                Write out a sum that computes the total area of these rectangles. You should reference <xref ref="wksht-definite-int-def"/> for how this sum should be set up. In that formula, you should leave the function <m>f</m> as a letter, but plug in the formulas that you just found for <m>x_k</m> and <m>\Delta x</m>.
+                
+            </p>
+        </statement>
+    </task>
+    <task workspace="2in">
+        <statement>
+            <p>
+                As a last step for this part, we want to use the formula that we have for <m>f(x) = x^2 + 3x</m> to get a sum that we can evaluate. Plug the formula that you got for <m>x_k</m> into <m>f(x)</m> to get a sum expression that we can work with. Make sure you have parentheses as needed.
+            </p>
+        </statement>
+    </task>
+</exercise>
+</page>
+<page>
+ <exercise>
+    <introduction>
+        <p>
+            Now, we want to simplify the sum from the previous problem. To do so, we'll need some summation formulas:
+            <md number="yes" xml:id="wksht-definite-int-sum-formulas">
+                \sum_{k=1}^N 1 = N \qquad \sum_{k=1}^N k = \frac{N(N+1)}{2} \qquad \sum_{k=1}^N k^2 = \frac{N(N+1)(2N+1)}{6}
+            </md>.
+            Our goal with this process is to manipulate the expression so that it no longer has any summation symbols in it and only depends on <m>N</m> (not <m>k</m>). <em>Note:</em> If you've been working in the packet so far, you'll want to move to separate paper for this part. There's definitely not enough space here.
+        </p>
+    </introduction>
+    <task workspace="3in">
+        <statement>
+            <p>
+                Take your summation expression from the previous part and distribute out as much as you can. Distribute the squared to everything it is attached to, distribute the <m>\Delta x</m> to everything, and move the <m>k</m> to the right of each term. Your goal here should be something like
+                <md>
+                    \sum_{k=1}^N (***) k^2 + (***) k
+                </md> where the <m>(***)</m> are a combination of numbers and <m>N</m> that do not involve <m>k</m>.
+                
+            </p>
+        </statement>
+    </task>
+    
+    <task workspace="1in">
+        <statement>
+            <p>
+                Since the <m>\sum</m> notation is addition, we know that we can split it up across addition, and can factor out constants, namely <md>
+                    \sum_{k=1}^N a_k + b_k = \sum_{k=1}^N a_k + \sum_{k=1}^N b_k \qquad \sum_{k=1}^N c \cdot a_k = c \cdot \sum_{k=1}^N a_k
+                </md> as long as <m>c</m> does not depend on <m>k</m>. (In this case, <m>c</m> is allowed to involve <m>N</m>, which it will). Combine these two ideas to convert this expression to something of the form
+                <md>
+                     (***) \sum_{k=1}^N k^2 + (***) \sum_{k=1}^N k
+                </md> where the <m>(***)</m> are a combination of numbers and <m>N</m> that do not involve <m>k</m>.
+            </p>
+        </statement>
+    </task>
+    <task workspace="2in">
+        <statement>
+            <p>
+                Apply the formulas in <xref ref="wksht-definite-int-sum-formulas"/> to replace the summations in your previous step with formulas depending only on <m>N</m>. You can simplify a bit if you want here but you do not have to.
+            </p>
+        </statement>
+    </task>
+
+ </exercise>
+
+ <exercise>
+    <introduction>
+        <p>
+            Now, the last step in this process is to compute the actual area under the curve.
+        </p>
+    </introduction>
+    <task workspace="4in">
+        <statement>
+            <p>
+                In <xref ref="wksht-definite-int-def"/>, the actual area is defined as the limit as <m>N \rightarrow \infty</m> of the sum. In the last problem, we manipulated the sum to only depend on <m>N</m>, which means we can take this limit. What value do we get here for the actual area under the curve? (<em>Hint:</em> Think about horizontal asyptotes.)
+            </p>
+        </statement>
+    </task>
+    <task workspace="2in">
+        <statement>
+            <p>
+                Compare this answer to the approximate areas you got for 4 and 8 rectangles. Was your assumption correct as to if the approximate areas were too big or too small?
+            </p>
+        </statement>
+    </task>
+ </exercise>
+
+ </page>
+
+</worksheet>

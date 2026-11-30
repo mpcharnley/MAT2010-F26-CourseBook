@@ -29,6 +29,7 @@
       <xi:include href="./notes/week11.ptx" />
       <xi:include href="./notes/week12.ptx" />
       <xi:include href="./notes/week13.ptx" />
+      <xi:include href="./notes/week14.ptx" />
       <!-- etc. -->
 
     </chapter>
@@ -47,6 +48,7 @@
       <xi:include href="./activities/08-related-rates.ptx" />
       <xi:include href="./activities/09-graph-sketching.ptx" />
       <xi:include href="./activities/10-optimization.ptx" />
+      <xi:include href="./activities/11-integral-riemann-sum.ptx" />
 
       <!-- Add more xi:include files here to include them in the main course -->
     </chapter>

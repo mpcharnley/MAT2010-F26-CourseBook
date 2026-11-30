@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="notes-week-14" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Week 14</title>
+
+<introduction>
+    <p>
+        This is an outline of the topics we covered in Week 14 of the semester, from November 30 to December 4.
+    </p>
+</introduction>
+
+<handout component="cur">
+    <title>Monday 11/30</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Define the definite integral as a limit of sums of areas of rectangles.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Establish properties of definite integrals by representing them as areas under a curve.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Areas Under Curves</title>
+
+<p component="b" workspace="4in">
+    Last time, we started discussing approximating areas under curves using sums of rectangles.
+</p>
+<p component="a">
+    Last time, we started discussing approximating areas under curves using sums of rectangles. Also mention sigma notation.
+</p>
+
+        </paragraphs>
+    </page>
+
+<page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Write out a sum to approximate the area under the graph of <m>e^{-x}</m> on <m>[1,5]</m> using a right Riemann sum with 8 rectangles.
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Physical Applications</title>
+            
+            <p component="b" workspace="4in">
+                We can also think about this type of sum in terms of velocity and distance.
+            </p>
+            <p component="a">
+                We can also think about this type of sum in terms of velocity and distance. If you tell me the speed you want to go, I can tell you how far you'll get in the next minute. Even if your speed changes a bit, the one value I have for your speed, mulitplied by the length of time, is a decent estimate for how far you'll get in the next minute. Especially if velociy doesn't change that quickly, or you have short enough time intervals where it doesn't really matter. Tie this into the idea of if you would multiply if things are constant, you find the area under the curve when they are not.
+            </p>
+        </paragraphs>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>General Formula for Riemann Sums</title>
+
+            <p component="b" workspace="4in">
+                If we tie all of these together, what can we get for a general formula for this situation? We will look at the simplest case where we always take equally spaced rectangles and right endpoints for height.
+            </p>
+            <p component="a">
+                If we tie all of these together, what can we get for a general formula for this situation? We will look at the simplest case where we always take equally spaced rectangles and right endpoints for height. Write out the formula for what this looks like, with the sum and endpoint stuff.
+            </p>
+            
+        </paragraphs>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Exact Area</title>
+            
+            <p component="b" workspace="4in">
+                These are all approximations to the area. How do we get the actual area under the curve?
+            </p>
+            <p component="a">
+                These are all approximations to the area. How do we get the actual area under the curve? If we take more rectangles, the approximation gets better. So, we can take a limit. A limit as the number of rectangles goes to infinity.
+            </p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Set up a limit and sum to determine the area under the graph of <m>y = x^2</m> over the interval <m>[1,5]</m>.
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>The Definite Integral</title>
+            <p>
+                Since this limit and sum are so useful, we give them a different symbol and name.
+            </p>
+
+<definition xml:id="def-definite-integral">
+    <statement>
+        <p component="b" workspace="4in">
+            The <em>defininte integral of the function <m>f(x)</m> over <m>[a,b]</m></em> is 
+        </p>
+        <p component="a">
+            The <em>defininte integral of the function <m>f(x)</m> over <m>[a,b]</m></em> is . We also say that <m>f</m> is integrable if this limit exists.
+        </p>
+    </statement>
+</definition>
+        </paragraphs>
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            Some important facts about the definite integral:
+        </p>
+        <p component="a">
+            Some important facts about the definite integral: It is a number. If f is positive, it is the area under the curve. If not, it is the net area. This area idea will be what drives all of the rest of the properties that we will get for this integral.
+        </p>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Let the graph of <m>f(x)</m> be given in the graph below. Compute <md>
+                        \int_{-3}^4 f(x)\ dx
+                    </md>.
+                    
+                </p>
+<image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="int-area-def-int-one">
+    <xi:include href="../../prefigure/int-area-def-int-one.xml" />
+  </prefigure>
+</image>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Properties of the Definite Integral</title>
+            
+            <p>
+                All of these properties can be proven from the definition, but it's much easier to think about them in terms of areas.
+            </p>
+
+            <p component="b" workspace="4in">
+                <nbsp />
+            </p>
+            <p component="a">
+                
+            </p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="2in">
+            <introduction>
+                <p>
+                    Compute each of the following.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <md>
+                            \int_0^1 \sqrt{1-x^2} + x\ dx
+                        </md>
+                        
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <md>
+                            \int_{-2}^2 3 - \sqrt{4-x^2}\ dx
+                        </md>
+                        
+                    </p>
+                </statement>
+        
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Properties involving Bounds of Integrations</title>
+            
+<p component="b" workspace="4in">
+    These next properties involve changing the limits of integration.
+</p>
+<p component="a">
+   These next properties involve changing the limits of integration. 
+</p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    If <m>\displaystyle \int_1^3 f(x)\ dx = 7</m> and <m>\displaystyle \int_1^5 f(x)\ dx = 4</m>, find <m>\displaystyle \int_3^5 f(x)\ dx</m>.
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    If <m>\displaystyle \int_1^4 f(x)\ dx = -2</m>, <m>\displaystyle \int_4^6 f(x)\ dx = 5</m> and <m>\displaystyle \int_1^6 g(x)\ dx = 8</m>, find <md> \int_1^6 3f(x) + 2g(x)\ dx</md>.
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Comparison Properties</title>
+            
+            <p component="b" workspace="4in">
+                The last properties come from the fact that a taller function will contain a larger area under it.
+            </p>
+            <p component="a">
+                The last properties come from the fact that a taller function will contain a larger area under it. 
+            </p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Estimate the integral <md>
+                        \int_0^2 x + \sin(x)\ dx
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Find a lower and upper bound for <md>
+                        \int_{-1}^1 e^{-x^2} \ dx
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+</handout>
+
+<handout component="cur">
+    <title>Tuesday 12/1</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Express properties of definite integrals in terms of areas.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Use limits to evaluate definite integrals.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Properties of Sums</title>
+
+        <p component="b" workspace="4in">
+            In order to use limits of sums to evaluate definite integrals (which we will only be doing today, more on that tomorrow), we need some properties of sums and sigma notation. All of these come from the fact that sigma notation is just addition.
+        </p>
+        <p component="a">
+            In order to use limits of sums to evaluate definite integrals (which we will only be doing today, more on that tomorrow), we need some properties of sums and sigma notation. All of these come from the fact that sigma notation is just addition. Splitting sums, distributing constants/pulling constants out.
+        </p>
+
+        <!-- Carry over notes here. That's probably all I really need. -->
+
+        </paragraphs>
+    </page>
+</handout>
+
+
+</section>
