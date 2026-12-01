@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="wksht-optimization-farmer-two-figure" width="410" height="310" viewBox="0 0 410 310">
+  <defs>
+    <clipPath id="wksht-optimization-farmer-two-__clipPath-0">
+      <rect x="5.0" y="5.0" width="400.0" height="300.0"/>
+    </clipPath>
+    <clipPath id="wksht-optimization-farmer-two-__clipPath-1">
+      <rect x="5.0" y="5.0" width="400.0" height="300.0"/>
+    </clipPath>
+  </defs>
+  <path id="wksht-optimization-farmer-two-__path-0" d="M 30.0 258.8 L 380.0 258.8 L 380.0 28.1 L 30.0 28.1 Z" stroke="black" stroke-width="2" fill="none" clip-path="url(#wksht-optimization-farmer-two-__clipPath-1)"/>
+  <path id="wksht-optimization-farmer-two-__path-1" d="M 380.0 258.8 L 180.0 258.8 L 180.0 277.3 L 380.0 277.3 Z" stroke="black" opacity="0.2" stroke-width="3" fill="red" clip-path="url(#wksht-optimization-farmer-two-__clipPath-1)"/>
+  <g id="wksht-optimization-farmer-two-__label-0" transform="translate(280.0,268.1) translate(-14.8,-6.1)">
+    <g id="wksht-optimization-farmer-two-__g-0">
+      <text font-family="sans-serif" font-size="14" x="0.0" y="11.0">Barn</text>
+    </g>
+  </g>
+  <g id="wksht-optimization-farmer-two-__label-1" transform="translate(205.0,143.5) scale(2.0,2.0) translate(-12.5,-6.1)">
+    <g id="wksht-optimization-farmer-two-__g-1">
+      <text font-family="sans-serif" font-size="14" x="0.0" y="11.0">Pen</text>
+    </g>
+  </g>
+  <g id="wksht-optimization-farmer-two-__label-2" transform="translate(280.0,254.8) translate(-9.0,-12.5)">
+    <g id="wksht-optimization-farmer-two-__g-2">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="18.096px" height="12.456px" role="img" focusable="false" viewBox="0 -666 1000 688" x="0.0" y="0.0">
+        <defs>
+          <path id="wksht-optimization-farmer-two-MJX-2-TEX-N-35" d="M164 157Q164 133 148 117T109 101H102Q148 22 224 22Q294 22 326 82Q345 115 345 210Q345 313 318 349Q292 382 260 382H254Q176 382 136 314Q132 307 129 306T114 304Q97 304 95 310Q93 314 93 485V614Q93 664 98 664Q100 666 102 666Q103 666 123 658T178 642T253 634Q324 634 389 662Q397 666 402 666Q410 666 410 648V635Q328 538 205 538Q174 538 149 544L139 546V374Q158 388 169 396T205 412T256 420Q337 420 393 355T449 201Q449 109 385 44T229 -22Q148 -22 99 32T50 154Q50 178 61 192T84 210T107 214Q132 214 148 197T164 157Z"/>
+          <path id="wksht-optimization-farmer-two-MJX-2-TEX-N-30" d="M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-id="0" data-semantic-speech="">
+              <use data-c="35" xlink:href="#wksht-optimization-farmer-two-MJX-2-TEX-N-35"/>
+              <use data-c="30" xlink:href="#wksht-optimization-farmer-two-MJX-2-TEX-N-30" transform="translate(500,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="wksht-optimization-farmer-two-__label-3" transform="translate(280.0,281.3) translate(-9.0,-0.0)">
+    <g id="wksht-optimization-farmer-two-__g-3">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.400px" width="18.096px" height="12.456px" role="img" focusable="false" viewBox="0 -666 1000 688" x="0.0" y="0.0">
+        <defs>
+          <path id="wksht-optimization-farmer-two-MJX-3-TEX-N-35" d="M164 157Q164 133 148 117T109 101H102Q148 22 224 22Q294 22 326 82Q345 115 345 210Q345 313 318 349Q292 382 260 382H254Q176 382 136 314Q132 307 129 306T114 304Q97 304 95 310Q93 314 93 485V614Q93 664 98 664Q100 666 102 666Q103 666 123 658T178 642T253 634Q324 634 389 662Q397 666 402 666Q410 666 410 648V635Q328 538 205 538Q174 538 149 544L139 546V374Q158 388 169 396T205 412T256 420Q337 420 393 355T449 201Q449 109 385 44T229 -22Q148 -22 99 32T50 154Q50 178 61 192T84 210T107 214Q132 214 148 197T164 157Z"/>
+          <path id="wksht-optimization-farmer-two-MJX-3-TEX-N-30" d="M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-id="0" data-semantic-speech="">
+              <use data-c="35" xlink:href="#wksht-optimization-farmer-two-MJX-3-TEX-N-35"/>
+              <use data-c="30" xlink:href="#wksht-optimization-farmer-two-MJX-3-TEX-N-30" transform="translate(500,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="wksht-optimization-farmer-two-__label-4" transform="translate(105.0,262.8) translate(-22.8,-0.0)">
+    <g id="wksht-optimization-farmer-two-__g-4">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -1.488px" width="45.616px" height="14.048px" role="img" focusable="false" viewBox="0 -694 2520.4 776" x="0.0" y="0.0">
+        <defs>
+          <path id="wksht-optimization-farmer-two-MJX-4-TEX-I-1D459" d="M117 59Q117 26 142 26Q179 26 205 131Q211 151 215 152Q217 153 225 153H229Q238 153 241 153T246 151T248 144Q247 138 245 128T234 90T214 43T183 6T137 -11Q101 -11 70 11T38 85Q38 97 39 102L104 360Q167 615 167 623Q167 626 166 628T162 632T157 634T149 635T141 636T132 637T122 637Q112 637 109 637T101 638T95 641T94 647Q94 649 96 661Q101 680 107 682T179 688Q194 689 213 690T243 693T254 694Q266 694 266 686Q266 675 193 386T118 83Q118 81 118 75T117 65V59Z"/>
+          <path id="wksht-optimization-farmer-two-MJX-4-TEX-N-2212" d="M84 237T84 250T98 270H679Q694 262 694 250T679 230H98Q84 237 84 250Z"/>
+          <path id="wksht-optimization-farmer-two-MJX-4-TEX-N-35" d="M164 157Q164 133 148 117T109 101H102Q148 22 224 22Q294 22 326 82Q345 115 345 210Q345 313 318 349Q292 382 260 382H254Q176 382 136 314Q132 307 129 306T114 304Q97 304 95 310Q93 314 93 485V614Q93 664 98 664Q100 666 102 666Q103 666 123 658T178 642T253 634Q324 634 389 662Q397 666 402 666Q410 666 410 648V635Q328 538 205 538Q174 538 149 544L139 546V374Q158 388 169 396T205 412T256 420Q337 420 393 355T449 201Q449 109 385 44T229 -22Q148 -22 99 32T50 154Q50 178 61 192T84 210T107 214Q132 214 148 197T164 157Z"/>
+          <path id="wksht-optimization-farmer-two-MJX-4-TEX-N-30" d="M96 585Q152 666 249 666Q297 666 345 640T423 548Q460 465 460 320Q460 165 417 83Q397 41 362 16T301 -15T250 -22Q224 -22 198 -16T137 16T82 83Q39 165 39 320Q39 494 96 585ZM321 597Q291 629 250 629Q208 629 178 597Q153 571 145 525T137 333Q137 175 145 125T181 46Q209 16 250 16Q290 16 318 46Q347 76 354 130T362 333Q362 478 354 524T321 597Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math" data-semantic-type="infixop" data-semantic-role="subtraction" data-semantic-id="3" data-semantic-children="0,2" data-semantic-content="1" data-semantic-speech="">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-id="0" data-semantic-parent="3" data-semantic-speech="">
+              <use data-c="1D459" xlink:href="#wksht-optimization-farmer-two-MJX-4-TEX-I-1D459"/>
+            </g>
+            <g data-mml-node="mo" data-semantic-type="operator" data-semantic-role="subtraction" data-semantic-id="1" data-semantic-parent="3" data-semantic-operator="infixop,−" data-semantic-speech="" transform="translate(520.2,0)">
+              <use data-c="2212" xlink:href="#wksht-optimization-farmer-two-MJX-4-TEX-N-2212"/>
+            </g>
+            <g data-mml-node="mn" data-semantic-type="number" data-semantic-role="integer" data-semantic-font="normal" data-semantic-id="2" data-semantic-parent="3" data-semantic-speech="" transform="translate(1520.4,0)">
+              <use data-c="35" xlink:href="#wksht-optimization-farmer-two-MJX-4-TEX-N-35"/>
+              <use data-c="30" xlink:href="#wksht-optimization-farmer-two-MJX-4-TEX-N-30" transform="translate(500,0)"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="wksht-optimization-farmer-two-__label-5" transform="translate(26.0,143.5) translate(-13.0,-4.1)">
+    <g id="wksht-optimization-farmer-two-__g-5">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="12.960px" height="8.216px" role="img" focusable="false" viewBox="0 -443 716 454" x="0.0" y="0.0">
+        <defs>
+          <path id="wksht-optimization-farmer-two-MJX-5-TEX-I-1D464" d="M580 385Q580 406 599 424T641 443Q659 443 674 425T690 368Q690 339 671 253Q656 197 644 161T609 80T554 12T482 -11Q438 -11 404 5T355 48Q354 47 352 44Q311 -11 252 -11Q226 -11 202 -5T155 14T118 53T104 116Q104 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Q21 293 29 315T52 366T96 418T161 441Q204 441 227 416T250 358Q250 340 217 250T184 111Q184 65 205 46T258 26Q301 26 334 87L339 96V119Q339 122 339 128T340 136T341 143T342 152T345 165T348 182T354 206T362 238T373 281Q402 395 406 404Q419 431 449 431Q468 431 475 421T483 402Q483 389 454 274T422 142Q420 131 420 107V100Q420 85 423 71T442 42T487 26Q558 26 600 148Q609 171 620 213T632 273Q632 306 619 325T593 357T580 385Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-id="0" data-semantic-speech="">
+              <use data-c="1D464" xlink:href="#wksht-optimization-farmer-two-MJX-5-TEX-I-1D464"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="wksht-optimization-farmer-two-__label-6" transform="translate(384.0,143.5) translate(0.0,-4.1)">
+    <g id="wksht-optimization-farmer-two-__g-6">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="12.960px" height="8.216px" role="img" focusable="false" viewBox="0 -443 716 454" x="0.0" y="0.0">
+        <defs>
+          <path id="wksht-optimization-farmer-two-MJX-6-TEX-I-1D464" d="M580 385Q580 406 599 424T641 443Q659 443 674 425T690 368Q690 339 671 253Q656 197 644 161T609 80T554 12T482 -11Q438 -11 404 5T355 48Q354 47 352 44Q311 -11 252 -11Q226 -11 202 -5T155 14T118 53T104 116Q104 170 138 262T173 379Q173 380 173 381Q173 390 173 393T169 400T158 404H154Q131 404 112 385T82 344T65 302T57 280Q55 278 41 278H27Q21 284 21 287Q21 293 29 315T52 366T96 418T161 441Q204 441 227 416T250 358Q250 340 217 250T184 111Q184 65 205 46T258 26Q301 26 334 87L339 96V119Q339 122 339 128T340 136T341 143T342 152T345 165T348 182T354 206T362 238T373 281Q402 395 406 404Q419 431 449 431Q468 431 475 421T483 402Q483 389 454 274T422 142Q420 131 420 107V100Q420 85 423 71T442 42T487 26Q558 26 600 148Q609 171 620 213T632 273Q632 306 619 325T593 357T580 385Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-id="0" data-semantic-speech="">
+              <use data-c="1D464" xlink:href="#wksht-optimization-farmer-two-MJX-6-TEX-I-1D464"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+  <g id="wksht-optimization-farmer-two-__label-7" transform="translate(205.0,24.1) translate(-2.7,-12.8)">
+    <g id="wksht-optimization-farmer-two-__g-7">
+      <svg xmlns:xlink="http://www.w3.org/1999/xlink" style="vertical-align: -0.200px" width="5.392px" height="12.760px" role="img" focusable="false" viewBox="0 -694 298 705" x="0.0" y="0.0">
+        <defs>
+          <path id="wksht-optimization-farmer-two-MJX-7-TEX-I-1D459" d="M117 59Q117 26 142 26Q179 26 205 131Q211 151 215 152Q217 153 225 153H229Q238 153 241 153T246 151T248 144Q247 138 245 128T234 90T214 43T183 6T137 -11Q101 -11 70 11T38 85Q38 97 39 102L104 360Q167 615 167 623Q167 626 166 628T162 632T157 634T149 635T141 636T132 637T122 637Q112 637 109 637T101 638T95 641T94 647Q94 649 96 661Q101 680 107 682T179 688Q194 689 213 690T243 693T254 694Q266 694 266 686Q266 675 193 386T118 83Q118 81 118 75T117 65V59Z"/>
+        </defs>
+        <g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)">
+          <g data-mml-node="math">
+            <g data-mml-node="mi" data-semantic-type="identifier" data-semantic-role="latinletter" data-semantic-font="italic" data-semantic-id="0" data-semantic-speech="">
+              <use data-c="1D459" xlink:href="#wksht-optimization-farmer-two-MJX-7-TEX-I-1D459"/>
+            </g>
+          </g>
+        </g>
+      </svg>
+    </g>
+  </g>
+</svg>
