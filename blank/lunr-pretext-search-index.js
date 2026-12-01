@@ -2698,7 +2698,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Week 14",
-  "body": " Week 14   This is an outline of the topics we covered in Week 14 of the semester, from November 30 to December 4.    Monday 11\/30     Define the definite integral as a limit of sums of areas of rectangles.    Establish properties of definite integrals by representing them as areas under a curve.       Areas Under Curves  Last time, we started discussing approximating areas under curves using sums of rectangles.       Write out a sum to approximate the area under the graph of on using a right Riemann sum with 8 rectangles.       Physical Applications  We can also think about this type of sum in terms of velocity and distance.      General Formula for Riemann Sums  If we tie all of these together, what can we get for a general formula for this situation? We will look at the simplest case where we always take equally spaced rectangles and right endpoints for height.      Exact Area  These are all approximations to the area. How do we get the actual area under the curve?       Set up a limit and sum to determine the area under the graph of over the interval .       The Definite Integral  Since this limit and sum are so useful, we give them a different symbol and name.    The defininte integral of the function over is       Some important facts about the definite integral:      Let the graph of be given in the graph below. Compute .     g(x) = -2*x  h(x)=-sqrt(1-(x-1)^2)  f(x)=x-2                Properties of the Definite Integral  All of these properties can be proven from the definition, but it's much easier to think about them in terms of areas.          Compute each of the following.                     Properties involving Bounds of Integrations  These next properties involve changing the limits of integration.       If and , find .        If , and , find .       Comparison Properties  The last properties come from the fact that a taller function will contain a larger area under it.       Estimate the integral .        Find a lower and upper bound for .       Tuesday 12\/1     Express properties of definite integrals in terms of areas.    Use limits to evaluate definite integrals.       Properties of Sums  In order to use limits of sums to evaluate definite integrals (which we will only be doing today, more on that tomorrow), we need some properties of sums and sigma notation. All of these come from the fact that sigma notation is just addition.      "
+  "body": " Week 14   This is an outline of the topics we covered in Week 14 of the semester, from November 30 to December 4.    Monday 11\/30     Define the definite integral as a limit of sums of areas of rectangles.    Establish properties of definite integrals by representing them as areas under a curve.       Areas Under Curves  Last time, we started discussing approximating areas under curves using sums of rectangles.       Write out a sum to approximate the area under the graph of on using a right Riemann sum with 8 rectangles.       Physical Applications  We can also think about this type of sum in terms of velocity and distance.      General Formula for Riemann Sums  If we tie all of these together, what can we get for a general formula for this situation? We will look at the simplest case where we always take equally spaced rectangles and right endpoints for height.      Exact Area  These are all approximations to the area. How do we get the actual area under the curve?       Set up a limit and sum to determine the area under the graph of over the interval .       The Definite Integral  Since this limit and sum are so useful, we give them a different symbol and name.    The defininte integral of the function over is       Some important facts about the definite integral:      Let the graph of be given in the graph below. Compute .     g(x) = -2*x  h(x)=-sqrt(1-(x-1)^2)  f(x)=x-2                Properties of the Definite Integral  All of these properties can be proven from the definition, but it's much easier to think about them in terms of areas.         Tuesday 12\/1     Express properties of definite integrals in terms of areas.    Use limits to evaluate definite integrals.       The Definite Integral  Recall the definition and notation of the definite integral from last class:       Compute each of the following.                     Properties involving Bounds of Integrations  These next properties involve changing the limits of integration.       If and , find .        If , and , find .       Comparison Properties  The last properties come from the fact that a taller function will contain a larger area under it.       Estimate the integral .        Find a lower and upper bound for .       Properties of Sums  In order to use limits of sums to evaluate definite integrals (which we will only be doing today, more on that tomorrow), we need some properties of sums and sigma notation. All of these come from the fact that sigma notation is just addition.      "
 },
 {
   "id": "notes-week-14-3-2",
@@ -2746,51 +2746,6 @@ var ptx_lunr_docs = [
   "body": "  Let the graph of be given in the graph below. Compute .     g(x) = -2*x  h(x)=-sqrt(1-(x-1)^2)  f(x)=x-2            "
 },
 {
-  "id": "notes-week-14-3-13-1",
-  "level": "2",
-  "url": "notes-week-14.html#notes-week-14-3-13-1",
-  "type": "Example",
-  "number": "243",
-  "title": "",
-  "body": "  Compute each of the following.                 "
-},
-{
-  "id": "notes-week-14-3-15-1",
-  "level": "2",
-  "url": "notes-week-14.html#notes-week-14-3-15-1",
-  "type": "Example",
-  "number": "244",
-  "title": "",
-  "body": "  If and , find .   "
-},
-{
-  "id": "notes-week-14-3-16-1",
-  "level": "2",
-  "url": "notes-week-14.html#notes-week-14-3-16-1",
-  "type": "Example",
-  "number": "245",
-  "title": "",
-  "body": "  If , and , find .   "
-},
-{
-  "id": "notes-week-14-3-18-1",
-  "level": "2",
-  "url": "notes-week-14.html#notes-week-14-3-18-1",
-  "type": "Example",
-  "number": "246",
-  "title": "",
-  "body": "  Estimate the integral .   "
-},
-{
-  "id": "notes-week-14-3-19-1",
-  "level": "2",
-  "url": "notes-week-14.html#notes-week-14-3-19-1",
-  "type": "Example",
-  "number": "247",
-  "title": "",
-  "body": "  Find a lower and upper bound for .   "
-},
-{
   "id": "notes-week-14-4-2",
   "level": "2",
   "url": "notes-week-14.html#notes-week-14-4-2",
@@ -2798,6 +2753,51 @@ var ptx_lunr_docs = [
   "number": "",
   "title": "",
   "body": "   Express properties of definite integrals in terms of areas.    Use limits to evaluate definite integrals.    "
+},
+{
+  "id": "notes-week-14-4-4-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-4-1",
+  "type": "Example",
+  "number": "243",
+  "title": "",
+  "body": "  Compute each of the following.                 "
+},
+{
+  "id": "notes-week-14-4-6-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-6-1",
+  "type": "Example",
+  "number": "244",
+  "title": "",
+  "body": "  If and , find .   "
+},
+{
+  "id": "notes-week-14-4-7-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-7-1",
+  "type": "Example",
+  "number": "245",
+  "title": "",
+  "body": "  If , and , find .   "
+},
+{
+  "id": "notes-week-14-4-9-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-9-1",
+  "type": "Example",
+  "number": "246",
+  "title": "",
+  "body": "  Estimate the integral .   "
+},
+{
+  "id": "notes-week-14-4-10-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-4-10-1",
+  "type": "Example",
+  "number": "247",
+  "title": "",
+  "body": "  Find a lower and upper bound for .   "
 },
 {
   "id": "wksht-sine-x-over-x",
