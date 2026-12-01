@@ -172,7 +172,39 @@
         </paragraphs>
     </page>
 
+</handout>
+
+<handout component="cur">
+    <title>Tuesday 12/1</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Express properties of definite integrals in terms of areas.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Use limits to evaluate definite integrals.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+
     <page>
+        <paragraphs>
+            <title>The Definite Integral</title>
+            
+            <p component="b" workspace="4in">
+                Recall the definition and notation of the <em>definite integral</em> from last class:
+            </p>
+            <p component="a">
+                Recall the definition and notation of the <em>definite integral</em> from last class: Formula, sum, area under curve. where does the notation come from.
+            </p>
+        </paragraphs>
+    </page>
+
+        <page>
         <example workspace="2in">
             <introduction>
                 <p>
@@ -288,24 +320,6 @@
         
     </page>
 
-</handout>
-
-<handout component="cur">
-    <title>Tuesday 12/1</title>
-    <objectives>
-        <ul>
-            <li>
-                <p>
-                    Express properties of definite integrals in terms of areas.
-                </p>
-            </li>
-            <li>
-                <p>
-                    Use limits to evaluate definite integrals.
-                </p>
-            </li>
-        </ul>
-    </objectives>
     <page>
         <paragraphs>
             <title>Properties of Sums</title>
@@ -318,6 +332,37 @@
         </p>
 
         <!-- Carry over notes here. That's probably all I really need. -->
+
+        </paragraphs>
+    </page>
+</handout>
+
+<handout component="future">
+    <title>Wednesday 12/2</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Understand the fundamental theorem of calculus in terms of areas and antiderivatives.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Compute the derivatives of integral functions using the fundamental theorem of calculus.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>The Fundamental Theorem of Calculus</title>
+
+    <p component="b" workspace="4in">
+        Today we get to what I think of as the capstone of Calculus 1: The Fundamental Theorem of Calculus. At its core, this theorem ties together the two main operations of the course: areas under curves and slopes of tangent lines.
+    </p>
+    <p component="a">
+        Today we get to what I think of as the capstone of Calculus 1: The Fundamental Theorem of Calculus. At its core, this theorem ties together the two main operations of the course: areas under curves and slopes of tangent lines. 
+    </p>
 
         </paragraphs>
     </page>
