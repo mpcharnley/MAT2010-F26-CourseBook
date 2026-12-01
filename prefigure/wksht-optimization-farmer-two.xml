@@ -1,0 +1,15 @@
+<diagram xmlns="https://prefigure.org" dimensions="(400,300)" margins="5">
+  <coordinates bbox="[-0.5,-1, 7.5, 5.5]">
+    <polygon points="((0,0), (7,0), (7,5), (0,5))" closed="yes" stroke="black" thickness="2"/>
+    <polygon points="((7,0), (3,0), (3,-0.4), (7,-0.4))" closed="yes" fill="red" stroke="black" thickness="3" opacity="0.2"/>
+    <label anchor="(5, -0.2)" alignment="c">Barn</label>
+    <label anchor="(3.5, 2.5)" alignment="c" scale="2">Pen</label>
+    <label anchor="(5, 0)" alignment="n"><m>50</m></label>
+    <label anchor="(5, -0.4)" alignment="s"><m>50</m></label>
+    <label anchor="(1.5, 0)" alignment="s"><m>l-50</m></label>
+    <label anchor="(0, 2.5)" alignment="w"><m>w</m></label>
+    <label anchor="(7, 2.5)" alignment="e"><m>w</m></label>
+    <label anchor="(3.5, 5)" alignment="n"><m>l</m></label>
+
+  </coordinates>
+</diagram>

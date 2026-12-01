@@ -31,7 +31,7 @@
     <!-- not the defaults.                                                   -->
       <exercise-inline statement="yes" hint="yes" answer="no" solution="no" />
       <exercise-divisional statement="yes" hint="yes" answer="no" solution="no" />
-      <exercise-worksheet statement="yes" hint="yes" answer="no" solution="no" />
+      <exercise-worksheet statement="yes" hint="yes" answer="no" solution="yes" />
       <!--<exercise-reading statement="yes" hint="yes" answer="no" solution="no" />-->
       <!--<exercise-project statement="yes" hint="yes" answer="yes" solution="yes" />-->
 

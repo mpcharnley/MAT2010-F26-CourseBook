@@ -1,0 +1,25 @@
+<diagram xmlns="https://prefigure.org" dimensions="(700,450)" margins="5">
+  <coordinates bbox="[-2.5,-1.5, 11.5, 7.5]">
+    <line endpoints="((-2, 0), (11, 0))" stroke="black" thickness="2"/>
+    <label anchor="(-1, 1)" alignment="c">Water</label>
+    <label anchor="(-1, -1)" alignment="c">Beach</label>
+    <polygon points="((0,0), (4,0), (10,6))" closed="no" stroke="black" thickness="3"/>
+    <polygon points="((4,0), (10,0), (10,6))" closed="no" stroke="black" thickness="3" dash="9 2 3 2"/>
+    <polygon points="((10,0.4), (9.6,0.4), (9.6,0))" closed="no" stroke="black" thickness="2"/>
+    <line endpoints="((0, 0), (10, 6))" stroke="black" thickness="2" dash="4 4"/>
+    <line endpoints="((4, -0.1), (4, 0.1))" stroke="black" thickness="2"/>
+    <label anchor="(2, 0)" alignment="s" scale="1.5"><m>x</m></label>
+    <label anchor="(7, 0)" alignment="s" scale="1.5"><m>y</m></label>
+    <line endpoints="((0, -0.4), (0, -0.6))" stroke="black" thickness="2"/>
+    <line endpoints="((10, -0.4), (10, -0.6))" stroke="black" thickness="2"/>
+    <line endpoints="((0, -0.5), (10, -0.5))" stroke="black" thickness="2"/>
+    <label anchor="(5, -0.5)" alignment="s"><m>40</m></label>
+    <line endpoints="((10.1, 6), (10.3, 6))" stroke="black" thickness="2"/>
+    <line endpoints="((10.1, 0), (10.3, 0))" stroke="black" thickness="2"/>
+    <line endpoints="((10.2, 0), (10.2, 6))" stroke="black" thickness="2"/>
+    <label anchor="(10.2, 3)" alignment="e"><m>24</m></label>
+    <point p="(0,0)" size="10" alignment="n" >Start</point>
+    <point p="(10,6)" size="10" alignment="n">Buoy</point>
+
+  </coordinates>
+</diagram>

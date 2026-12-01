@@ -35,6 +35,17 @@
                 Draw a picture for this problem. Your sketch should be a rectangle, and part of one side of that rectangle is blocked by a barn. Since we're looking for dimensions in this problem, what should our variables be? Label each side of your diagram with those variables. Make sure to factor in the barn length when you do this.
             </p>
         </statement>
+        <solution>
+            <image width="60%">
+            <prefigure xmlns="https://prefigure.org"
+             label="wksht-optimization-farmer-one">
+            <xi:include href="../../prefigure/wksht-optimization-farmer-one.xml" />
+            </prefigure>
+            </image>
+            <p>
+                The variables we are allowed to pick here are the length and width of the pen. Note that the fence on the bottom side only takes up <m>l-10</m> in length because the barn fills in the last 10 feet.
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -42,6 +53,11 @@
                 What is our objective function? What are we trying to maximize? How can we write that in terms of our variables from the previous part?
             </p>
         </statement>
+        <solution>
+            <p>
+                We are trying to maximize the area here. Based on our choice of variables above, this is <m>A = lw</m>.
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -49,13 +65,34 @@
                 What constraints do we have on this problem? One of the constraints involves the amount of fencing that Farmer Brown has. The other constraints involve the fact that every length in your picture must be non-negative. Make sure your constraints make every length non-negative, not just some of them.
             </p>
         </statement>
+        <solution>
+            <p>
+                We have several constraints in this problem. The first is that all lengths in the diagram must be positive. This means that <m>l \geq 0</m>, <m>w \geq 0</m> and <m> l-10 \geq 0</m> or <m>l \geq 10</m>. Therefore, the relevant constraints here are that <m>l \geq 10</m> and <m>w \geq 0</m>. Finally, we have the perimeter constraint that says that we have <quantity><mag>90</mag><unit base="foot"/></quantity> of fencing. Based on the parts of the diagram that need fencing, this tells us that
+                <md>
+                    l-10 + w + l + w = 90
+                </md>
+                or <md>
+                    2l+2w -10 = 90 \qquad \Rightarrow \qquad 2l+2w = 100
+                </md>.
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
             <p>
-                Use the constraints to convert this problem into a maximization problem for a function of one variable on an interval. You'll need to solve out for one of the variables in one of the constraits, plug that into the objective function, and then determine the interval from the physical constraints. 
+                Use the constraints to convert this problem into a maximization problem for a function of one variable on an interval. You'll need to solve out for one of the variables in one of the constraints, plug that into the objective function, and then determine the interval from the physical constraints. 
             </p>
         </statement>
+        <solution>
+            <p>
+                Taking the perimeter constraint, <m>2l + 2w = 100</m>, we can rewrite this as <m>w = 50-l</m>. Plugging this into our objective function gives
+                <md>
+                    A = lw = l(50-l) = 50l-l^2
+                </md>.
+                We then need an interval in <m>l</m> to make this relevant. We already know <m>l \geq 10</m>. From the <m>w \geq 0</m> constraint, we get that <m>50-l \geq 0</m> or <m>l \leq 50</m>. Therefore, we are looking to maximize <m>A(l) = 50l-l^2</m> on the interval <m>[10,50]</m>.
+                
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -63,6 +100,23 @@
                 Solve the calculus problem. This will involve taking the derivative, setting to zero to find critical points, and then plugging all valid points into the original function. Do we want to consider the critical point here? Is it in the correct interval? Where is the maximum value?
             </p>
         </statement>
+        <solution>
+            <p>
+                We first differentiate the objective function:
+                <md>
+                    A'(l) = 50-2l
+                </md>.
+                Setting this to zero and solving for <m>l</m> gives <m>l = 25</m>. This is within our interval, so the three points we need to check are <m>l=10</m>, <m>l = 25</m>, and <m>l = 50</m>. Computing (using the original factored form), we see that
+                <md>
+                    <mrow> A(10) \amp  = (10)(40) = 400</mrow>
+                    <mrow> A(25) \amp  = (25)(25) = 625</mrow>
+                    <mrow>A(50) \amp  = (50)(0) = 0</mrow>
+                </md>.
+                Therefore, the maximum value is <m>625</m>.
+                
+                
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -70,6 +124,11 @@
                 State your answer in terms of the original context of the problem. What did the problem ask you for and how can you state that based on the information that you know?
             </p>
         </statement>
+        <solution>
+            <p>
+                The problem asked us for the dimensions of the largest pen by area. We found that <m>l = 25</m> gave us the maximum, which corresponds to a value of <m>w = 50-l = 25</m>. Therefore, the largest pen that can be built is <quantity><mag>25</mag><unit base="foot"/></quantity> by <quantity><mag>25</mag><unit base="foot"/></quantity>.
+            </p>
+        </solution>
     </task>
 </exercise>
 
@@ -89,6 +148,17 @@
                 Draw a picture for this problem. Your sketch should be a rectangle, and part of one side of that rectangle is blocked by a barn. Since we're looking for dimensions in this problem, what should our variables be? Label each side of your diagram with those variables. Make sure to factor in the barn length when you do this.
             </p>
         </statement>
+        <solution>
+            <image width="60%">
+            <prefigure xmlns="https://prefigure.org"
+             label="wksht-optimization-farmer-two">
+            <xi:include href="../../prefigure/wksht-optimization-farmer-two.xml" />
+            </prefigure>
+            </image>
+            <p>
+                The variables we are allowed to pick here are the length and width of the pen. Note that the fence on the bottom side only takes up <m>l-50</m> in length because the barn fills in the last 50 feet.
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -96,6 +166,11 @@
                 What is our objective function? How can we write that in terms of our variables from the previous part?
             </p>
         </statement>
+        <solution>
+            <p>
+                We are trying to maximize the area here. Based on our choice of variables above, this is <m>A = lw</m>.
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -103,6 +178,17 @@
                 What constraints do we have on this problem? One of the constraints involves the amount of fencing that Farmer Brown has. The other constraints involve the fact that every length in your picture must be non-negative. Make sure your constraints make every length non-negative, not just some of them.
             </p>
         </statement>
+        <solution>
+            <p>
+                We have several constraints in this problem. The first is that all lengths in the diagram must be positive. This means that <m>l \geq 0</m>, <m>w \geq 0</m> and <m> l-50 \geq 0</m> or <m>l \geq 50</m>. Therefore, the relevant constraints here are that <m>l \geq 50</m> and <m>w \geq 0</m>. Finally, we have the perimeter constraint that says that we have <quantity><mag>90</mag><unit base="foot"/></quantity> of fencing. Based on the parts of the diagram that need fencing, this tells us that
+                <md>
+                    l-50 + w + l + w = 90
+                </md>
+                or <md>
+                    2l+2w -50 = 90 \qquad \Rightarrow \qquad 2l+2w = 140
+                </md>.
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -110,6 +196,16 @@
                 Use the constraints to convert this problem into a maximization problem for a function of one variable on an interval. 
             </p>
         </statement>
+        <solution>
+            <p>
+                Taking the perimeter constraint, <m>2l + 2w = 140</m>, we can rewrite this as <m>w = 70-l</m>. Plugging this into our objective function gives
+                <md>
+                    A = lw = l(70-l) = 70l-l^2
+                </md>.
+                We then need an interval in <m>l</m> to make this relevant. We already know <m>l \geq 50</m>. From the <m>w \geq 0</m> constraint, we get that <m>70-l \geq 0</m> or <m>l \leq 70</m>. Therefore, we are looking to maximize <m>A(l) = 70l-l^2</m> on the interval <m>[50,70]</m>.
+                
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -117,6 +213,22 @@
                 Solve the calculus problem. Do we want to consider the critical point here? Is it in the correct interval? Where is the maximum value?
             </p>
         </statement>
+        <solution>
+            <p>
+                We first differentiate the objective function:
+                <md>
+                    A'(l) = 70-2l
+                </md>.
+                Setting this to zero and solving for <m>l</m> gives <m>l = 35</m>. However, the interval we are considering here is <m>[50,70]</m>. Therefore, <m>35</m> is outside this interval and we do not want to consider it. Thus, the only two points that we need to check are the endpoints, <m>l=50</m> and <m>l = 70</m>. Computing (using the original factored form), we see that
+                <md>
+                    <mrow> A(50) \amp  = (50)(20) = 1000</mrow>
+                    <mrow> A(70) \amp  = (70)(0) = 0</mrow>
+                </md>.
+                Therefore, the maximum value is <m>1000</m>.
+                
+                
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -124,6 +236,11 @@
                 State your answer in terms of the original context of the problem. What did the problem ask you for and how can you state that based on the information that you know?
             </p>
         </statement>
+        <solution>
+            <p>
+                The problem asked us for the dimensions of the largest pen by area. We found that <m>l = 50</m> gave us the maximum, which corresponds to a value of <m>w = 70-l = 20</m>. Therefore, the largest pen that can be built is <quantity><mag>50</mag><unit base="foot"/></quantity> by <quantity><mag>20</mag><unit base="foot"/></quantity>. In this scenario, the pen is exactly as wide as the barn and stretches <quantity><mag>20</mag><unit base="foot"/></quantity> away from it.
+            </p>
+        </solution>
     </task>
 </exercise>
 
@@ -142,6 +259,17 @@
                 Draw a picture for this problem. You should start with a triangle which starts from your current position, one side goes straight down the beach until it is even with the buoy, then extends perpendicular out to the buoy. What you get to choose here is <q>how far you run down the shore before jumping in</q>, which means you get to pick a point along the side on the beach at which to jump in the water, after which point you'll swim on a straight-line to the buoy. Let <m>x</m> be the distance you decide to run on the shore and <m>y</m> the remaining distance to the perpendicular point. Solve for all other lengths in your image.
             </p>
         </statement>
+        <solution>
+            <image width="80%">
+            <prefigure xmlns="https://prefigure.org"
+             label="wksht-optimization-buoy">
+            <xi:include href="../../prefigure/wksht-optimization-buoy.xml" />
+            </prefigure>
+            </image>
+            <p>
+                The diagram shows these variables as described in the problem statement. <m>x</m> is the distance that you run down the shore before jumping into the water and <m>y</m> is the remaining distance to the spot directly in line with the buoy. The buoy is <quantity><mag>40</mag><unit base="foot"/></quantity> down the shore and <quantity><mag>24</mag><unit base="foot"/></quantity> out into the water.
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -149,6 +277,20 @@
                 What is our objective function? We want to minimize the time it takes to get to the buoy. If you know how fast you run, and how far you run is <m>x</m>, how long does it take you to get that far? Do the same for the swimming part and add them together.
             </p>
         </statement>
+        <solution>
+            <p>
+                Our objective function here is time. Since distance is rate times time, we can find time as distance divided by rate. For the running part, we know that we run at a speed of <quantity><mag>13</mag><unit base="foot"/><per base="second"/></quantity>, and since we run a distance of <m>x</m>, the time it takes us to do this is <md>
+                    \frac{x}{13}
+                </md> seconds. Similarly, we can swim at a rate of <quantity><mag>5</mag><unit base="foot"/><per base="second"/></quantity>. However, the distance we swim is not <m>y</m>, it is the hypotenuse of the right triangle in the bottom right corner. Therefore, this distance is <m>\sqrt{y^2 + 24^2}</m> and so the time it takes to swim out to the buoy is
+                <md>
+                    \frac{\sqrt{y^2 + 24^2}}{5}
+                </md> seconds. Thus, our final objective function is these two terms added together:
+                <md>
+                    \frac{x}{13} + \frac{\sqrt{y^2 + 24^2}}{5}
+                </md>.
+                
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -156,6 +298,11 @@
                 What constraints do we have on this problem? We can determine how <m>x</m> and <m>y</m> relate. It is much easier to solve this problem in terms of <m>y</m> than <m>x</m>. What's the biggest and smallest <m>y</m> can be?
             </p>
         </statement>
+        <solution>
+            <p>
+                For this problem, we know that <m>x \geq 0</m> and <m>y \geq 0</m> because they are both lengths. We also know that <m>x+y=40</m> because those two lengths make up the entire distance to the point in line with the buoy. From this, we know that <m>x = 40-y</m> so that <m>x \geq 0</m> implies that <m>y \leq 40</m>.
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -163,6 +310,19 @@
                 Use the constraints to convert this problem into a minimization problem for a function of one variable on an interval. 
             </p>
         </statement>
+        <solution>
+            <p>
+                We can take our objective function 
+                <md>
+                    \frac{x}{13} + \frac{\sqrt{y^2 + 24^2}}{5}
+                </md>
+                and plug in the fact that <m>x = 40-y</m> to get a function of one variable
+                <md>
+                    T(y) = \frac{40-y}{13} + \frac{\sqrt{y^2 + 24^2}}{5}
+                </md>. Based on the previous part, we know that we want <m>y \geq 0</m> and <m>y \leq 40</m>, so we are trying to minimize this function on <m>[0,40]</m>.
+                
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -170,6 +330,42 @@
                 Solve the calculus problem. Do we want to consider the critical point here? Is it in the correct interval? Where is the minimum value?
             </p>
         </statement>
+        <solution>
+            <p>
+                We can rewrite the objective function as 
+                <md>
+                    T(y) = \frac{1}{13}(40-y) + \frac{1}{5}\left(y^2 + 24^2\right)^{1/2}
+                </md>. Taking the derivative of this function gives
+                <md>
+                <mrow> T'(y) \amp = \frac{1}{13}(-1) + \frac{1}{5} \frac{1}{2}\left(y^2 + 24^2\right)^{-1/2}(2y)</mrow>
+                <mrow> \amp = -\frac{1}{13} + \frac{1}{5} \frac{y}{\sqrt{y^2 + 24^2}}</mrow>
+                </md> and we want to solve for any <m>y</m> values where this is zero. Setting this to zero and rearranging gives
+                <md>
+                    <mrow>0 \amp = -\frac{1}{13} + \frac{1}{5} \frac{y}{\sqrt{y^2 + 24^2}}</mrow>
+                    <mrow>\frac{1}{13} \amp = \frac{1}{5} \frac{y}{\sqrt{y^2 + 24^2}}</mrow>
+                    <mrow>\frac{5}{13} \amp = \frac{y}{\sqrt{y^2 + 24^2}}</mrow>
+                    <mrow>5\sqrt{y^2 + 24^2} \amp = 13y</mrow>
+                </md>.
+                We can then square both sides of the equation to get
+                <md>
+                    <mrow> 25(y^2 + 24^2)\amp = 169y^2 </mrow>
+                    <mrow> 25y^2 + 25\cdot 24^2 \amp = 169y^2 </mrow>
+                    <mrow> (5\cdot 24)^2 \amp = 144y^2 </mrow>
+                    <mrow> 5\cdot 24 \amp = 12y </mrow>
+                    <mrow> 10 \amp = y </mrow>
+                </md>.       
+            </p>
+            <p>
+                The critical point of <m>y=10</m> is within the desired interval of <m>[0,40]</m>, so we need to check three points: <m>y=0</m>, <m>y=10</m>, and <m>y=40</m>.
+                <md>
+                    <mrow> T(0) \amp  = \frac{40-(0)}{13} + \frac{\sqrt{(0)^2 + 24^2}}{5} = \frac{40}{13} + \frac{24}{5} \approx 7.877</mrow>
+                    <mrow> T(10) \amp  = \frac{40-(10)}{13} + \frac{\sqrt{(10)^2 + 24^2}}{5} = \frac{30}{13} + \frac{26}{5} \approx 7.508</mrow>
+                    <mrow> T(40) \amp  = \frac{40-(40)}{13} + \frac{\sqrt{(40)^2 + 24^2}}{5} = \frac{0}{13} + \frac{\sqrt{1600+576}}{5} \approx 9.330</mrow>
+                </md>.
+                Therefore, the minimum value is attained at <m>y = 10</m>.
+                
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -177,6 +373,11 @@
                 State your answer in terms of the original context of the problem. What did the problem ask you for and how can you state that based on the information that you know?
             </p>
         </statement>
+        <solution>
+            <p>
+                The problem asks how far you should run down the shore before jumping in the water. Based on the diagram, this <m>x</m>, which we saw is <m>x = 40-y</m>. Since the minimum is attained when <m>y=10</m>, it happens when <m>x=30</m>. Therefore, you should run <quantity><mag>30</mag><unit base="foot"/></quantity> down the beach before jumping into the water and swimming to the buoy in order to minimize the time it takes to get there.
+            </p>
+        </solution>
     </task>
 </exercise>
 
@@ -198,6 +399,17 @@
                 We don't technically need a picture for this one, but it won't hurt to sketch one anyway. What variables are we allowed to pick to specify this can?
             </p>
         </statement>
+        <solution>
+            <image width="40%">
+            <prefigure xmlns="https://prefigure.org"
+             label="wksht-optimization-can">
+            <xi:include href="../../prefigure/wksht-optimization-can.xml" />
+            </prefigure>
+            </image>
+            <p>
+                We are able to choose the radius <m>r</m> and height <m>h</m> of the cylinder.
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -205,6 +417,15 @@
                 What is our objective function? 
             </p>
         </statement>
+        <solution>
+            <p>
+                If we want to minimize the amount of material used, that means we want to minimize the surface area. Therefore, our objective function is 
+                <md>
+                    SA = 2\pi r^2 + 2\pi r h
+                </md>.
+                
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -212,6 +433,14 @@
                 What constraints do we have on this problem? Are they restrictions on what the variables can be?
             </p>
         </statement>
+        <solution>
+            <p>
+                The main constraints are that all lengths must be positive, namely <m>r \gt 0</m> and <m> h \gt 0</m>. Outisde of that, we know that the volume must be <quantity><mag>54\pi</mag><unit base="inch" exp="3"/></quantity>. This means that 
+                <md>
+                    54\pi = \pi r^2 h
+                </md>.
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -219,6 +448,23 @@
                 Use the constraints to convert this problem into a minimization problem for a function of one variable on an interval. What kind of interval do you get here?
             </p>
         </statement>
+        <solution>
+            <p>
+                We can use the volume equation and solve for <m>h</m>, which will allow us to reduce the objective function to one variable.
+                <md>
+                    54\pi = \pi r^2 h \qquad h = \frac{54}{r^2}
+                </md>. This allows us to write the surface area equation as 
+                <md>
+                    <mrow> SA \amp = 2\pi r^2 + 2\pi r h </mrow>
+                    <mrow> \amp = 2\pi r^2 + 2\pi r \frac{54}{r^2} </mrow>
+                    <mrow> SA(r) \amp = 2\pi r^2 + \frac{108\pi}{r} </mrow>
+                </md>.
+                We already know that we need <m>r \gt 0</m>. With <m>h \gt 0</m>, we have that <m>\frac{54}{r^2} \gt 0</m>, and this gives us no upper bound on <m>r</m>. Therefore, we are trying to minimize the function <md>
+                    SA(r) = 2\pi r^2 + \frac{108\pi}{r}
+                </md> on the interval <m>(0,\infty)</m>.
+                
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -226,6 +472,55 @@
                 Solve the calculus problem. Do we want to consider the critical point here? Is it in the correct interval? Where is the minimum value? Since we have an open interval, we need to be a bit more careful about justifying that we have a minimum. We can either use the first derivative test or limits. 
             </p>
         </statement>
+        <solution>
+            <p>
+                To start, we take the derivative of our objective function:
+                <md>
+                    <mrow> SA(r) \amp = 2\pi r^2 + \frac{108\pi}{r} </mrow>
+                    <mrow> SA'(r) \amp = 4\pi r - \frac{108\pi}{r^2} </mrow>
+                </md>. To find critical points, we want this derivative to be zero or undefined. This is only undefined at <m>r=0</m>, which is not in our domain. For the derivative being zero, we get 
+                <md>
+                    <mrow> 0 \amp = 4\pi r - \frac{108\pi}{r^2} </mrow> 
+                    <mrow> \frac{108\pi}{r^2} \amp = 4\pi r </mrow> 
+                    <mrow> \frac{27}{r^2} \amp = r </mrow> 
+                    <mrow> 27 \amp = r^3 </mrow> 
+                    <mrow> r \amp = 3 </mrow> 
+                </md>. Therefore, the only critical point is at <m>r = 3</m>. This should be a minimum, but we need to justify that somehow.
+            </p>
+
+            <p>
+                Option 1: Limits. While we don't have actual endpoints for this interval that we can plug in, we can take limits as the surface area approaches those values. For this, we see that
+                <md>
+                    <mrow> \lim_{r\rightarrow 0} SA(r) \amp = \lim_{r\rightarrow 0} 2\pi r^2 + \frac{108\pi}{r} = 0 + \infty = \infty </mrow>
+                    <mrow> \lim_{r\rightarrow \infty} SA(r) \amp = \lim_{r\rightarrow 0} 2\pi r^2 + \frac{108\pi}{r} = \infty + 0 = \infty </mrow>
+                </md>.
+                Since both endpoints go to infinity and the value at the critical point is 
+                <md>
+                    SA(3) = 2\pi (3)^2 + \frac{108\pi}{3} = 18\pi + 36\pi = 54\pi
+                </md>, this means that the surface area is minimized at <m>r=3</m>.
+            </p>
+            <p>
+                Option 2: First derivative. We can build a sign chart for <m>SA'(r)</m>. For <m>r \lt 3</m>, say <m>r = 2</m>
+                <md>
+                    SA'(2) = 4\pi (2) - \frac{108\pi}{(2)^2} = 8\pi - 27 \pi  \lt 0
+                </md> and for <m>r \gt 3</m>, say <m>r = 4</m>,
+                <md>
+                    SA'(4) = 4\pi (4) - \frac{108\pi}{(4)^2} = 16\pi - \frac{27}{4} \pi  \gt 0
+                </md>. 
+                Therefore, the function <m>SA(r)</m> is decreasing for <m>r \lt 3</m> and increasing for <m>r \gt 3</m>, which means that the value at <m>r = 3</m> is a global minimum.
+            </p>
+            <p>
+                Option 3: Second Derivative. We compute <m>SA''(r)</m>:
+                <md>
+                    <mrow> SA'(r) \amp = 4\pi r - \frac{108\pi}{r^2} </mrow>
+                    <mrow> SA''(r) \amp = 4\pi + \frac{216\pi}{r^3} \gt 0</mrow>
+                </md>
+                which is always positive for any positive value of <m>r</m>. Since the second derivative is always positive (it needs to be always positive, not just positive at the one point), we know that the one critical point that we find must be a global minimum.
+            </p>
+            <p>
+                In any of the three cases, we verify that <m>r=3</m> is a global minimum for this function.
+            </p>
+        </solution>
     </task>
     <task>
         <statement>
@@ -233,6 +528,15 @@
                 State your answer in terms of the original context of the problem. What did the problem ask you for and how can you state that based on the information that you know?
             </p>
         </statement>
+        <solution>
+            <p>
+                The problem asked us to find the radius and height of the cylindrical can that minimizes the surface area with the given volume. We know that the global minimum happens at <m>r = 3</m>. Plugging this back into the equation defining <m>h</m> tells us that 
+                <md>
+                    h = \frac{54}{r^2} = \frac{54}{3^2} = 6
+                </md>.
+                Therefore, the can that minimizes the surface area has a radius of <quantity><mag>3</mag><unit base="inch"/></quantity> and height of <quantity><mag>6</mag><unit base="inch"/></quantity>.
+            </p>
+        </solution>
     </task>
 </exercise>
 
