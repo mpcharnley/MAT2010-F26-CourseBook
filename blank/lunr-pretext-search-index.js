@@ -2698,7 +2698,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Week 14",
-  "body": " Week 14   This is an outline of the topics we covered in Week 14 of the semester, from November 30 to December 4.    Monday 11\/30     Define the definite integral as a limit of sums of areas of rectangles.    Establish properties of definite integrals by representing them as areas under a curve.       Areas Under Curves  Last time, we started discussing approximating areas under curves using sums of rectangles.       Write out a sum to approximate the area under the graph of on using a right Riemann sum with 8 rectangles.       Physical Applications  We can also think about this type of sum in terms of velocity and distance.      General Formula for Riemann Sums  If we tie all of these together, what can we get for a general formula for this situation? We will look at the simplest case where we always take equally spaced rectangles and right endpoints for height.      Exact Area  These are all approximations to the area. How do we get the actual area under the curve?       Set up a limit and sum to determine the area under the graph of over the interval .       The Definite Integral  Since this limit and sum are so useful, we give them a different symbol and name.    The defininte integral of the function over is       Some important facts about the definite integral:      Let the graph of be given in the graph below. Compute .     g(x) = -2*x  h(x)=-sqrt(1-(x-1)^2)  f(x)=x-2                Properties of the Definite Integral  All of these properties can be proven from the definition, but it's much easier to think about them in terms of areas.         Tuesday 12\/1     Express properties of definite integrals in terms of areas.    Use limits to evaluate definite integrals.       The Definite Integral  Recall the definition and notation of the definite integral from last class:       Compute each of the following.                     Properties involving Bounds of Integrations  These next properties involve changing the limits of integration.       If and , find .        If , and , find .       Comparison Properties  The last properties come from the fact that a taller function will contain a larger area under it.       Estimate the integral .        Find a lower and upper bound for .       Properties of Sums  In order to use limits of sums to evaluate definite integrals (which we will only be doing today, more on that tomorrow), we need some properties of sums and sigma notation. All of these come from the fact that sigma notation is just addition.      "
+  "body": " Week 14   This is an outline of the topics we covered in Week 14 of the semester, from November 30 to December 4.    Monday 11\/30     Define the definite integral as a limit of sums of areas of rectangles.    Establish properties of definite integrals by representing them as areas under a curve.       Areas Under Curves  Last time, we started discussing approximating areas under curves using sums of rectangles.       Write out a sum to approximate the area under the graph of on using a right Riemann sum with 8 rectangles.       Physical Applications  We can also think about this type of sum in terms of velocity and distance.      General Formula for Riemann Sums  If we tie all of these together, what can we get for a general formula for this situation? We will look at the simplest case where we always take equally spaced rectangles and right endpoints for height.      Exact Area  These are all approximations to the area. How do we get the actual area under the curve?       Set up a limit and sum to determine the area under the graph of over the interval .       The Definite Integral  Since this limit and sum are so useful, we give them a different symbol and name.    The defininte integral of the function over is       Some important facts about the definite integral:      Let the graph of be given in the graph below. Compute .     g(x) = -2*x  h(x)=-sqrt(1-(x-1)^2)  f(x)=x-2                Properties of the Definite Integral  All of these properties can be proven from the definition, but it's much easier to think about them in terms of areas.         Tuesday 12\/1     Express properties of definite integrals in terms of areas.    Use limits to evaluate definite integrals.       The Definite Integral  Recall the definition and notation of the definite integral from last class:       Compute each of the following.                     Properties involving Bounds of Integrations  These next properties involve changing the limits of integration.       If and , find .        If , and , find .       Comparison Properties  The last properties come from the fact that a taller function will contain a larger area under it.       Estimate the integral .        Find a lower and upper bound for .       Properties of Sums  In order to use limits of sums to evaluate definite integrals (which we will only be doing today, more on that tomorrow), we need some properties of sums and sigma notation. All of these come from the fact that sigma notation is just addition.       Wednesday 12\/2     Understand the fundamental theorem of calculus in terms of areas and antiderivatives.    Compute the derivatives of integral functions using the fundamental theorem of calculus.       The Fundamental Theorem of Calculus  Today we get to what I think of as the capstone of Calculus 1: The Fundamental Theorem of Calculus. At its core, this theorem ties together the two main operations of the course: areas under curves and slopes of tangent lines.      The Area Function  Let be a continuous function on an interval and define .       Consider the graph of the function drawn below            Define by . Find , , , and .      Since this is a function, we can think about taking its derivative. If we do, something miraculous happens.   The Fundamental Theorem of Calculus, Part 1   Let be a function that is continuous on . Define .      Why should this be true? We're taking a derivative, so we should look at that derivative from the definition.    In Leibniz notation, this theorem says that .    Compute each of the following derivatives                      Compute the following derivative: .       Fundamental Theorem Part 2  The second part of the fundamental theorem saves us from all of the issues of needing to use limits and Riemann Sums to find areas under curves.    If is a continuous function on , then          Why should this theorem be true?      Compute .        Find the area under the graph of between and .        Find the area under one hump of the graph of .        Compute .        Complete each of the following using the Fundamental Theorems of Calculus.     Find for .      Find the net area contained between the graph of and the -axis over the interval . Does your answer make sense based on what this graph looks like?       "
 },
 {
   "id": "notes-week-14-3-2",
@@ -2798,6 +2798,105 @@ var ptx_lunr_docs = [
   "number": "247",
   "title": "",
   "body": "  Find a lower and upper bound for .   "
+},
+{
+  "id": "notes-week-14-5-2",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-5-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Understand the fundamental theorem of calculus in terms of areas and antiderivatives.    Compute the derivatives of integral functions using the fundamental theorem of calculus.    "
+},
+{
+  "id": "notes-week-14-5-5-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-5-5-1",
+  "type": "Example",
+  "number": "248",
+  "title": "",
+  "body": "  Consider the graph of the function drawn below            Define by . Find , , , and .   "
+},
+{
+  "id": "thm-FTC-Part-One",
+  "level": "2",
+  "url": "notes-week-14.html#thm-FTC-Part-One",
+  "type": "Theorem",
+  "number": "249",
+  "title": "The Fundamental Theorem of Calculus, Part 1.",
+  "body": " The Fundamental Theorem of Calculus, Part 1   Let be a function that is continuous on . Define .   "
+},
+{
+  "id": "notes-week-14-5-8-2",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-5-8-2",
+  "type": "Example",
+  "number": "250",
+  "title": "",
+  "body": "  Compute each of the following derivatives                 "
+},
+{
+  "id": "notes-week-14-5-9-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-5-9-1",
+  "type": "Example",
+  "number": "251",
+  "title": "",
+  "body": "  Compute the following derivative: .   "
+},
+{
+  "id": "thm-FTC-Part-Two",
+  "level": "2",
+  "url": "notes-week-14.html#thm-FTC-Part-Two",
+  "type": "Theorem",
+  "number": "252",
+  "title": "",
+  "body": "  If is a continuous function on , then   "
+},
+{
+  "id": "notes-week-14-5-12-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-5-12-1",
+  "type": "Example",
+  "number": "253",
+  "title": "",
+  "body": "  Compute .   "
+},
+{
+  "id": "notes-week-14-5-13-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-5-13-1",
+  "type": "Example",
+  "number": "254",
+  "title": "",
+  "body": "  Find the area under the graph of between and .   "
+},
+{
+  "id": "notes-week-14-5-14-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-5-14-1",
+  "type": "Example",
+  "number": "255",
+  "title": "",
+  "body": "  Find the area under one hump of the graph of .   "
+},
+{
+  "id": "notes-week-14-5-15-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-5-15-1",
+  "type": "Example",
+  "number": "256",
+  "title": "",
+  "body": "  Compute .   "
+},
+{
+  "id": "notes-week-14-5-16-1",
+  "level": "2",
+  "url": "notes-week-14.html#notes-week-14-5-16-1",
+  "type": "Example",
+  "number": "257",
+  "title": "",
+  "body": "  Complete each of the following using the Fundamental Theorems of Calculus.     Find for .      Find the net area contained between the graph of and the -axis over the interval . Does your answer make sense based on what this graph looks like?    "
 },
 {
   "id": "wksht-sine-x-over-x",
@@ -3704,7 +3803,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "wksht-integral-riemann-sum.html#wksht-definite-int-sketch-one-fig",
   "type": "Figure",
-  "number": "315",
+  "number": "325",
   "title": "",
   "body": " Actual Area       f(x) = x^2 + 3*x       "
 },
@@ -3713,7 +3812,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "wksht-integral-riemann-sum.html#wksht-definite-int-sketch-two-fig",
   "type": "Figure",
-  "number": "316",
+  "number": "326",
   "title": "",
   "body": " 4 rectangles       f(x) = x^2 + 3*x       "
 },
@@ -3722,7 +3821,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "wksht-integral-riemann-sum.html#wksht-definite-int-sketch-three-fig",
   "type": "Figure",
-  "number": "317",
+  "number": "327",
   "title": "",
   "body": " 8 rectangles       f(x) = x^2 + 3*x       "
 },
@@ -3794,7 +3893,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-trig.html#handout-trig-2-3-2-2",
   "type": "Table",
-  "number": "318",
+  "number": "328",
   "title": "Special Angles of Trigonometric Functions",
   "body": " Special Angles of Trigonometric Functions                   Undefined       Undefined       "
 },

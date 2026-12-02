@@ -252,6 +252,7 @@ eBookConfig.enable_chatcodes =  false;
 <ul class="structural toc-item-list active" id="ptx-toc-group-notes-week-14">
 <li class="toc-item toc-handout"><div class="toc-title-box"><a href="notes-week-14.html#notes-week-14-3" class="internal"><span class="title">Monday 11/30</span></a></div></li>
 <li class="toc-item toc-handout"><div class="toc-title-box"><a href="notes-week-14.html#notes-week-14-4" class="internal"><span class="title">Tuesday 12/1</span></a></div></li>
+<li class="toc-item toc-handout"><div class="toc-title-box"><a href="notes-week-14.html#notes-week-14-5" class="internal"><span class="title">Wednesday 12/2</span></a></div></li>
 </ul>
 </li>
 </ul>
@@ -566,6 +567,225 @@ eBookConfig.enable_chatcodes =  false;
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Properties of Sums"><a tabindex="-1" href="#notes-week-14-4-11-1" title="Copy heading and permalink for Paragraphs: Properties of Sums" aria-label="Copy heading and permalink for Paragraphs: Properties of Sums">🔗</a></div>
 </section></section><div class="autopermalink" aria-hidden="true" data-description="Handout: Tuesday 12/1"><a tabindex="-1" href="#notes-week-14-4" title="Copy heading and permalink for Handout: Tuesday 12/1" aria-label="Copy heading and permalink for Handout: Tuesday 12/1">🔗</a></div>
+</section>
+<section class="handout" id="notes-week-14-5" data-margins="0.75in 0.75in 0.75in 0.75in" data-header-first-left="Name: _____________" data-header-first-right="Date: __________">
+<h2 class="heading hide-type">
+<span class="type">Handout</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Wednesday 12/2</span><div class="print-links"><a href="?printpreview=notes-week-14-5" class="print-link" title="Print preview"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8ad;</span></a></div>
+</h2>
+<article class="objectives goal-like" id="notes-week-14-5-2"><h3 class="heading"><span class="type">Objectives</span></h3>
+<ul class="disc" id="notes-week-14-5-2-1">
+<li id="notes-week-14-5-2-1-1">
+<div class="para" id="notes-week-14-5-2-1-1-1">Understand the fundamental theorem of calculus in terms of areas and antiderivatives.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Objective"><a tabindex="-1" href="#notes-week-14-5-2-1-1" title="Copy heading and permalink for Objective" aria-label="Copy heading and permalink for Objective">🔗</a></div>
+</li>
+<li id="notes-week-14-5-2-1-2">
+<div class="para" id="notes-week-14-5-2-1-2-1">Compute the derivatives of integral functions using the fundamental theorem of calculus.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-2-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Objective"><a tabindex="-1" href="#notes-week-14-5-2-1-2" title="Copy heading and permalink for Objective" aria-label="Copy heading and permalink for Objective">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Objectives"><a tabindex="-1" href="#notes-week-14-5-2" title="Copy heading and permalink for Objectives" aria-label="Copy heading and permalink for Objectives">🔗</a></div>
+</article><section class="onepage" id="notes-week-14-5-3">
+<section class="paragraphs" id="notes-week-14-5-3-1"><h3 class="heading"><span class="title">The Fundamental Theorem of Calculus.</span></h3>
+<div class="para" id="notes-week-14-5-3-1-2">Today we get to what I think of as the capstone of Calculus 1: The Fundamental Theorem of Calculus. At its core, this theorem ties together the two main operations of the course: areas under curves and slopes of tangent lines.<div class="workspace" data-space="4in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-3-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: The Fundamental Theorem of Calculus"><a tabindex="-1" href="#notes-week-14-5-3-1" title="Copy heading and permalink for Paragraphs: The Fundamental Theorem of Calculus" aria-label="Copy heading and permalink for Paragraphs: The Fundamental Theorem of Calculus">🔗</a></div>
+</section></section><section class="onepage" id="notes-week-14-5-4">
+<section class="paragraphs" id="notes-week-14-5-4-1"><h3 class="heading"><span class="title">The Area Function.</span></h3>
+<div class="para logical" id="notes-week-14-5-4-1-2">
+<div class="para">Let <span class="process-math">\(f(x)\)</span> be a continuous function on an interval <span class="process-math">\([a,b]\)</span> and define</div>
+<div class="displaymath process-math" id="notes-week-14-5-4-1-2-3">
+\begin{equation*}
+g(x) = \int_a^x f(t)\ dt\text{.}
+\end{equation*}
+</div>
+<div class="workspace" data-space="4in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-4-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: The Area Function"><a tabindex="-1" href="#notes-week-14-5-4-1" title="Copy heading and permalink for Paragraphs: The Area Function" aria-label="Copy heading and permalink for Paragraphs: The Area Function">🔗</a></div>
+</section></section><section class="onepage" id="notes-week-14-5-5">
+<article class="example example-like" id="notes-week-14-5-5-1"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">248</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="notes-week-14-5-5-1-1-1">Consider the graph of the function <span class="process-math">\(f(x)\)</span> drawn below<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-5-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="generated/prefigure/int-FTC-area-one.svg" role="img" class="contained"></div> 
+<div class="para logical" id="notes-week-14-5-5-1-1-3">
+<div class="para">Define <span class="process-math">\(g(x)\)</span> by</div>
+<div class="displaymath process-math" id="notes-week-14-5-5-1-1-3-2">
+\begin{equation*}
+g(x) = \int_1^x f(t)\ dt\text{.}
+\end{equation*}
+</div>
+<div class="para">Find <span class="process-math">\(g(0)\text{,}\)</span> <span class="process-math">\(g(1)\text{,}\)</span> <span class="process-math">\(g(4)\text{,}\)</span> and <span class="process-math">\(g(8)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-5-1-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="4in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 248"><a tabindex="-1" href="#notes-week-14-5-5-1" title="Copy heading and permalink for Example 248" aria-label="Copy heading and permalink for Example 248">🔗</a></div>
+</article></section><section class="onepage" id="notes-week-14-5-6">
+<div class="para" id="notes-week-14-5-6-1">Since this <span class="process-math">\(g(x)\)</span> is a function, we can think about taking its derivative. If we do, something miraculous happens.<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm-FTC-Part-One"><h3 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">249</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Fundamental Theorem of Calculus, Part 1.</span>
+</h3>
+<div class="para logical" id="thm-FTC-Part-One-2-1">
+<div class="para">Let <span class="process-math">\(f(x)\)</span> be a function that is continuous on <span class="process-math">\([a,b]\text{.}\)</span> Define</div>
+<div class="displaymath process-math" id="thm-FTC-Part-One-2-1-3">
+\begin{equation*}
+g(x) = \int_a^x f(t)\ dt\text{.}
+\end{equation*}
+</div>
+<div class="workspace" data-space="3in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-FTC-Part-One-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 249: The Fundamental Theorem of Calculus, Part 1"><a tabindex="-1" href="#thm-FTC-Part-One" title="Copy heading and permalink for Theorem 249: The Fundamental Theorem of Calculus, Part 1" aria-label="Copy heading and permalink for Theorem 249: The Fundamental Theorem of Calculus, Part 1">🔗</a></div>
+</article></section><section class="onepage" id="notes-week-14-5-7">
+<div class="para" id="notes-week-14-5-7-1">Why should this be true? We’re taking a derivative, so we should look at that derivative from the definition.<div class="workspace" data-space="4in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="notes-week-14-5-8">
+<div class="para logical" id="notes-week-14-5-8-1">
+<div class="para">In Leibniz notation, this theorem says that</div>
+<div class="displaymath process-math" id="notes-week-14-5-8-1-1">
+\begin{equation*}
+\frac{d}{dx} \int_a^x f(t)\ dt = f(x)\text{.}
+\end{equation*}
+</div>
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-8-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="example example-like" id="notes-week-14-5-8-2"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">250</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="introduction" id="notes-week-14-5-8-2-1">
+<div class="para" id="notes-week-14-5-8-2-1-1">Compute each of the following derivatives<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-8-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="notes-week-14-5-8-2-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para" id="notes-week-14-5-8-2-2-1-1">
+<span class="process-math">\(\displaystyle \frac{d}{dx} \int_1^x \sqrt{1 + \sin^2(5t)}\ dt\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-8-2-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 250.a"><a tabindex="-1" href="#notes-week-14-5-8-2-2" title="Copy heading and permalink for Task 250.a" aria-label="Copy heading and permalink for Task 250.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="notes-week-14-5-8-2-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="notes-week-14-5-8-2-3-1-1">
+<span class="process-math">\(\displaystyle \frac{d}{dx} \int_\pi^x \frac{e^{-t^2}}{1 + t^4}\ dt\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-8-2-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 250.b"><a tabindex="-1" href="#notes-week-14-5-8-2-3" title="Copy heading and permalink for Task 250.b" aria-label="Copy heading and permalink for Task 250.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Example 250"><a tabindex="-1" href="#notes-week-14-5-8-2" title="Copy heading and permalink for Example 250" aria-label="Copy heading and permalink for Example 250">🔗</a></div>
+</article></section><section class="onepage" id="notes-week-14-5-9">
+<article class="example example-like" id="notes-week-14-5-9-1"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">251</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="notes-week-14-5-9-1-1-1">
+<div class="para">Compute the following derivative:</div>
+<div class="displaymath process-math" id="notes-week-14-5-9-1-1-1-1">
+\begin{equation*}
+\frac{d}{dx} \int_4^{x^3} \sec^4(t)\ dt\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-9-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="4in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 251"><a tabindex="-1" href="#notes-week-14-5-9-1" title="Copy heading and permalink for Example 251" aria-label="Copy heading and permalink for Example 251">🔗</a></div>
+</article></section><section class="onepage" id="notes-week-14-5-10">
+<section class="paragraphs" id="notes-week-14-5-10-1"><h3 class="heading"><span class="title">Fundamental Theorem Part 2.</span></h3>
+<div class="para" id="notes-week-14-5-10-1-2">The second part of the fundamental theorem saves us from all of the issues of needing to use limits and Riemann Sums to find areas under curves.<div class="workspace" data-space="1in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-10-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm-FTC-Part-Two"><h4 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">252</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h4>
+<div class="para" id="thm-FTC-Part-Two-1-1">If <span class="process-math">\(f(x)\)</span> is a continuous function on <span class="process-math">\([a,b]\text{,}\)</span> then<div class="workspace" data-space="3in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-FTC-Part-Two-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 252"><a tabindex="-1" href="#thm-FTC-Part-Two" title="Copy heading and permalink for Theorem 252" aria-label="Copy heading and permalink for Theorem 252">🔗</a></div>
+</article>
+<div class="para" id="notes-week-14-5-10-1-4"> <div class="workspace" data-space="2in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-10-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraphs: Fundamental Theorem Part 2"><a tabindex="-1" href="#notes-week-14-5-10-1" title="Copy heading and permalink for Paragraphs: Fundamental Theorem Part 2" aria-label="Copy heading and permalink for Paragraphs: Fundamental Theorem Part 2">🔗</a></div>
+</section></section><section class="onepage" id="notes-week-14-5-11">
+<div class="para" id="notes-week-14-5-11-1">Why should this theorem be true?<div class="workspace" data-space="4in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-11-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section><section class="onepage" id="notes-week-14-5-12">
+<article class="example example-like" id="notes-week-14-5-12-1"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">253</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="notes-week-14-5-12-1-1-1">
+<div class="para">Compute</div>
+<div class="displaymath process-math" id="notes-week-14-5-12-1-1-1-1">
+\begin{equation*}
+\int_1^3 x^2 + 2x\ dx\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-12-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="4in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 253"><a tabindex="-1" href="#notes-week-14-5-12-1" title="Copy heading and permalink for Example 253" aria-label="Copy heading and permalink for Example 253">🔗</a></div>
+</article></section><section class="onepage" id="notes-week-14-5-13">
+<article class="example example-like" id="notes-week-14-5-13-1"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">254</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="notes-week-14-5-13-1-1-1">Find the area under the graph of <span class="process-math">\(y = e^x\)</span> between <span class="process-math">\(x = -1\)</span> and <span class="process-math">\(x = 4\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-13-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="4in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 254"><a tabindex="-1" href="#notes-week-14-5-13-1" title="Copy heading and permalink for Example 254" aria-label="Copy heading and permalink for Example 254">🔗</a></div>
+</article></section><section class="onepage" id="notes-week-14-5-14">
+<article class="example example-like" id="notes-week-14-5-14-1"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">255</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="notes-week-14-5-14-1-1-1">Find the area under one hump of the graph of <span class="process-math">\(y = \sin(x)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-14-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="4in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 255"><a tabindex="-1" href="#notes-week-14-5-14-1" title="Copy heading and permalink for Example 255" aria-label="Copy heading and permalink for Example 255">🔗</a></div>
+</article></section><section class="onepage" id="notes-week-14-5-15">
+<article class="example example-like" id="notes-week-14-5-15-1"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">256</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="notes-week-14-5-15-1-1-1">
+<div class="para">Compute</div>
+<div class="displaymath process-math" id="notes-week-14-5-15-1-1-1-1">
+\begin{equation*}
+\int_0^1 \frac{1}{1+r^2}\ dr\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-15-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="4in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 256"><a tabindex="-1" href="#notes-week-14-5-15-1" title="Copy heading and permalink for Example 256" aria-label="Copy heading and permalink for Example 256">🔗</a></div>
+</article></section><section class="onepage" id="notes-week-14-5-16">
+<article class="example example-like" id="notes-week-14-5-16-1"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">257</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="introduction" id="notes-week-14-5-16-1-1">
+<div class="para" id="notes-week-14-5-16-1-1-1">Complete each of the following using the Fundamental Theorems of Calculus.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-16-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="notes-week-14-5-16-1-2"><h4 class="heading"><span class="codenumber">(a)</span></h4>
+<div class="para logical" id="notes-week-14-5-16-1-2-1-1">
+<div class="para">Find <span class="process-math">\(g''(x)\)</span> for</div>
+<div class="displaymath process-math" id="notes-week-14-5-16-1-2-1-1-2">
+\begin{equation*}
+g(x) = \int_3^x \sin^2(4t)\ dt\text{.}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-16-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="0in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 257.a"><a tabindex="-1" href="#notes-week-14-5-16-1-2" title="Copy heading and permalink for Task 257.a" aria-label="Copy heading and permalink for Task 257.a">🔗</a></div>
+</article>
+<article class="task exercise-like" id="notes-week-14-5-16-1-3"><h4 class="heading"><span class="codenumber">(b)</span></h4>
+<div class="para" id="notes-week-14-5-16-1-3-1-1">Find the net area contained between the graph of <span class="process-math">\(y = x^2 - x - 6\)</span> and the <span class="process-math">\(x\)</span>-axis over the interval <span class="process-math">\([-2,4]\text{.}\)</span> Does your answer make sense based on what this graph looks like?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#notes-week-14-5-16-1-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="workspace" data-space="4in"></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 257.b"><a tabindex="-1" href="#notes-week-14-5-16-1-3" title="Copy heading and permalink for Task 257.b" aria-label="Copy heading and permalink for Task 257.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Example 257"><a tabindex="-1" href="#notes-week-14-5-16-1" title="Copy heading and permalink for Example 257" aria-label="Copy heading and permalink for Example 257">🔗</a></div>
+</article></section><div class="autopermalink" aria-hidden="true" data-description="Handout: Wednesday 12/2"><a tabindex="-1" href="#notes-week-14-5" title="Copy heading and permalink for Handout: Wednesday 12/2" aria-label="Copy heading and permalink for Handout: Wednesday 12/2">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Section: Week 14"><a tabindex="-1" href="#notes-week-14" title="Copy heading and permalink for Section: Week 14" aria-label="Copy heading and permalink for Section: Week 14">🔗</a></div>
 </section>
 </div>
