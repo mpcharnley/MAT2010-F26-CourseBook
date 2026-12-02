@@ -337,7 +337,7 @@
     </page>
 </handout>
 
-<handout component="future">
+<handout component="cur">
     <title>Wednesday 12/2</title>
     <objectives>
         <ul>
@@ -361,10 +361,317 @@
         Today we get to what I think of as the capstone of Calculus 1: The Fundamental Theorem of Calculus. At its core, this theorem ties together the two main operations of the course: areas under curves and slopes of tangent lines.
     </p>
     <p component="a">
-        Today we get to what I think of as the capstone of Calculus 1: The Fundamental Theorem of Calculus. At its core, this theorem ties together the two main operations of the course: areas under curves and slopes of tangent lines. 
+        Today we get to what I think of as the capstone of Calculus 1: The Fundamental Theorem of Calculus. At its core, this theorem ties together the two main operations of the course: areas under curves and slopes of tangent lines. We spent a lot of time talking about tangent lines (derivatives) and have spent the last few days talking about areas under curves (definite integrals)
     </p>
 
         </paragraphs>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>The Area Function</title>
+
+            <p component="b" workspace="4in">
+                Let <m>f(x)</m> be a continuous function on an interval <m>[a,b]</m> and define <md>
+                    g(x) = \int_a^x f(t)\ dt
+                </md>.
+                
+            </p>
+            <p component="a">
+                Let <m>f(x)</m> be a continuous function on an interval <m>[a,b]</m> and define <md>
+                    g(x) = \int_a^x f(t)\ dt
+                </md>.
+                What does this function represent? Does it make sense that it is a function? Why did we change the letter in the integral?  
+            </p>
+            
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Consider the graph of the function <m>f(x)</m> drawn below
+                </p>
+                <image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="int-FTC-area-one">
+    <xi:include href="../../prefigure/int-FTC-area-one.xml" />
+  </prefigure>
+</image>
+<p>
+    Define <m>g(x)</m> by <md>
+        g(x) = \int_1^x f(t)\ dt
+    </md>.
+    Find <m>g(0)</m>, <m>g(1)</m>, <m>g(4)</m>, and <m>g(8)</m>.
+</p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <p component="b" workspace="2in">
+            Since this <m>g(x)</m> is a function, we can think about taking its derivative. If we do, something miraculous happens.
+        </p>
+        <p component="a">
+            Since this <m>g(x)</m> is a function, we can think about taking its derivative. If we do, something miraculous happens. 
+        </p>
+
+        <theorem xml:id="thm-FTC-Part-One">
+            <title>The Fundamental Theorem of Calculus, Part 1</title>         
+            <statement>
+                <p component="b" workspace="3in">
+                    Let <m>f(x)</m> be a function that is continuous on <m>[a,b]</m>. Define <md>
+                        g(x) = \int_a^x f(t)\ dt
+                    </md>.
+                </p>
+                <p component="a">
+                     Let <m>f(x)</m> be a function that is continuous on <m>[a,b]</m>. Define <md>
+                        g(x) = \int_a^x f(t)\ dt
+                    </md>. Then <m>g(x)</m> is continuous on <m>[a,b]</m>, differentiable on <m>(a,b)</m> and <m>g'(x) = f(x)</m>.
+                </p>
+            </statement>
+        </theorem>
+        
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            Why should this be true? We're taking a derivative, so we should look at that derivative from the definition.
+        </p>
+        <p component="a">
+            Why should this be true? We're taking a derivative, so we should look at that derivative from the definition. Reduce to the integral over a small region. Draw a picture and motivate that it should be <m>f(x)</m>, particularly in the limit.
+        </p>
+    </page>
+
+    <page>
+        <p component="b" workspace="2in">
+            In Leibniz notation, this theorem says that <md>
+                \frac{d}{dx} \int_a^x f(t)\ dt = f(x)
+            </md>. 
+            
+        </p>
+        <p component="a">
+            In Leibniz notation, this theorem says that <md>
+                \frac{d}{dx} \int_a^x f(t)\ dt = f(x)
+            </md>. 
+             That is, the derivative cancels out the integral. 
+        </p>
+        <example workspace="0in">
+            <introduction>
+                <p>
+                    Compute each of the following derivatives
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \frac{d}{dx} \int_1^x \sqrt{1 + \sin^2(5t)}\ dt</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="2in">
+                <statement>
+                    <p>
+                        <m>\displaystyle \frac{d}{dx} \int_\pi^x \frac{e^{-t^2}}{1 + t^4}\ dt</m>
+                    </p>
+                </statement>
+        
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Compute the following derivative:
+                    <md>
+                        \frac{d}{dx} \int_4^{x^3} \sec^4(t)\ dt
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Fundamental Theorem Part 2</title>
+            <p component="b" workspace="1in">
+                The second part of the fundamental theorem saves us from all of the issues of needing to use limits and Riemann Sums to find areas under curves.
+            </p>
+            <p component="a">
+                The second part of the fundamental theorem saves us from all of the issues of needing to use limits and Riemann Sums to find areas under curves. It gives us the equivalent of the shortcut formulas for derivatives.
+            </p>
+
+            <theorem xml:id="thm-FTC-Part-Two">
+                <statement>
+                    <p component="b" workspace="3in">
+                        If <m>f(x)</m> is a continuous function on <m>[a,b]</m>, then
+                    </p>
+                    <p component="a">
+                        If <m>f(x)</m> is a continuous function on <m>[a,b]</m>, then <md>
+                            \int_a^b f(t)\ dt = F(b) - F(a)
+                        </md>
+                        where <m>F(x)</m> is any antiderivative for <m>f(x)</m>.
+                    </p>
+                </statement>
+            </theorem>
+
+            <p component="b" workspace="2in">
+                <nbsp />
+            </p>
+            <p component="a">
+                What this means is that the entire area process has been reduced to finding antiderivative, which we have formulas for. It's just the derivative formulas done backwards.
+            </p>
+            
+        </paragraphs>
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            Why should this theorem be true?
+        </p>
+        <p component="a">
+            Why should this theorem be true? If we define <md>
+                g(x) = \int_a^x f(t)\ dt
+            </md>, we know that <m>g(x)</m> is an antiderivative of <m>f(x)</m>. Furthermore
+            <md>
+                \int_a^b f(t)\ dt = g(b) = g(b) - g(a)
+            </md> since <m>g(a) = 0</m>. Now, if <m>F(x)</m> is any other antiderivative of <m>f(x)</m>, then we know that <m>F(x) = g(x) + C</m> for some constant <m>C</m> by the mean value theorem. Therefore
+            <md>
+                F(b) - F(a) = [g(b) + C] - [g(a) + C] = g(b) - g(a) = \int_a^b f(t)\ dt
+            </md> as desired.
+            
+        </p>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Compute <md>
+                        \int_1^3 x^2 + 2x\ dx
+                    </md>.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Find the area under the graph of <m>y = e^x</m> between <m>x = -1</m> and <m>x = 4</m>.
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Find the area under one hump of the graph of <m>y = \sin(x)</m>.
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+         <example workspace="4in">
+            <statement>
+                <p>
+                    Compute <md>
+                        \int_0^1 \frac{1}{1+r^2}\ dr
+                    </md>.
+                    
+                </p>
+            </statement>
+         
+         </example>
+         
+    </page>
+
+    <page>
+        <example workspace="0in">
+            <introduction>
+                <p>
+                    Complete each of the following using the Fundamental Theorems of Calculus.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        Find <m>g''(x)</m> for <md>g(x) = \int_3^x \sin^2(4t)\ dt</md>.
+                    </p>
+                </statement>
+        
+            </task>
+            <task workspace="4in">
+                <statement>
+                    <p>
+                        Find the net area contained between the graph of <m>y = x^2 - x - 6</m> and the <m>x</m>-axis over the interval <m>[-2,4]</m>. Does your answer make sense based on what this graph looks like?
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+        
+    </page>
+</handout>
+
+<handout component="future">
+    <title>Friday 12/4</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Discuss the conceptual implications of the Fundamental Theorem of Calculus
+                </p>
+            </li>
+            <li>
+                <p>
+                    Apply these ideas to motion problems. 
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Idea of the FTC</title>
+
+<p component="b" workspace="4in">
+    The Fundamental Theorems of Calculus formalize the connection between derivatives and integrals. Expressed in a slightly different way from yesterday, they say that:
+</p>
+<p component="a">
+    The Fundamental Theorems of Calculus formalize the connection between derivatives and integrals. Expressed in a slightly different way from yesterday, they say that: cancellation of derivative and integral. These are inverse operations.
+</p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            How does this idea apply to motion problems?
+        </p>
+        <p component="a">
+            How does this idea apply to motion problems? Since <m>v = s'</m>, that means if we integrate <m>v</m>, we get the change in <m>s</m>, which is displacement. What if we wanted distance traveled instead? Well, then we need to integrate speed, which is the absolute value of velocity. To do this, need to split up into pieces based on where <m>v</m> is positive and negative, because we have no formula for integrating the absolute value. 
+        </p>
     </page>
 </handout>
 

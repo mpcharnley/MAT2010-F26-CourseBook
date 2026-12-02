@@ -1,0 +1,15 @@
+<diagram xmlns="https://prefigure.org" dimensions="(300,300)" margins="5">
+  <coordinates bbox="[-1,-5,10,6]">
+    <grid-axes xlabel="x" ylabel="y"/>
+    <polygon points="((0,0), (2,4), (5,4), (6,0), (7, -3), (10, -3))" stroke="blue" thickness="3"/>
+  </coordinates>
+</diagram>
+
+<!-- include as 
+<image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="wksht-graphing-lines-inter">
+    <xi:include href="../../prefigure/test-diagram.xml" />
+  </prefigure>
+</image>
+-->
