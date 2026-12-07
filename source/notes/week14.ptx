@@ -592,20 +592,7 @@
         
     </page>
 
-    <page>
-         <example workspace="4in">
-            <statement>
-                <p>
-                    Compute <md>
-                        \int_0^1 \frac{1}{1+r^2}\ dr
-                    </md>.
-                    
-                </p>
-            </statement>
-         
-         </example>
-         
-    </page>
+    
 
     <page>
         <example workspace="0in">
@@ -635,7 +622,7 @@
     </page>
 </handout>
 
-<handout component="future">
+<handout component="cur">
     <title>Friday 12/4</title>
     <objectives>
         <ul>
@@ -647,6 +634,11 @@
             <li>
                 <p>
                     Apply these ideas to motion problems. 
+                </p>
+            </li>
+            <li>
+                <p>
+                    Quiz on Optimization and Riemann Sums.
                 </p>
             </li>
         </ul>
@@ -673,6 +665,49 @@
             How does this idea apply to motion problems? Since <m>v = s'</m>, that means if we integrate <m>v</m>, we get the change in <m>s</m>, which is displacement. What if we wanted distance traveled instead? Well, then we need to integrate speed, which is the absolute value of velocity. To do this, need to split up into pieces based on where <m>v</m> is positive and negative, because we have no formula for integrating the absolute value. 
         </p>
     </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Assume that the horizontal velocity of a drone is given by
+                    <md>
+                        v(t) = t^3 - 6t^2 + 8t 
+                    </md>.
+                    Determine the net displacement of the drone between <m>t=0</m> and <m>t=3</m>, as well as the distance traveled over this same time range.
+                    
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+         <example workspace="4in">
+            <statement>
+                <p>
+                    Compute <md>
+                        \int_0^1 \frac{1}{1+r^2}\ dr
+                    </md>.
+                    
+                </p>
+            </statement>
+         
+         </example>
+         
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Review for Quiz</title>
+            
+            <p workspace="1in">
+                Today's quiz is on Optimization and Riemann Sums to approximate areas.                
+            </p>
+        </paragraphs>
+    </page>
+
 </handout>
 
 

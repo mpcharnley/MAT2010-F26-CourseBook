@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="notes-week-15" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Week 15</title>
+
+<introduction>
+    <p>
+        This is an outline of the topics we covered in Week 15 of the semester, from December 7 to 11.
+    </p>
+</introduction>
+
+<handout component="cur">
+    <title>Monday 12/7</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Review the Fundamental Theorem of Calculus
+                </p>
+            </li>
+            <li>
+                <p>
+                    Apply the theorem in a variety of scenarios.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>The Fundamental Theorem of Calculus</title>
+
+            <p component="b" workspace="4in">
+                What were the two parts of this theorem that we discussed last week?
+            </p>
+            <p component="a">
+                What were the two parts of this theorem that we discussed last week? Derivative of the area function gets you back to where you started. Areas can be computed using antiderivatives.
+            </p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="0in">
+            <introduction>
+                <p>
+                    Complete each of the following using the Fundamental Theorems of Calculus.
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        Find <m>g''(x)</m> for <md>g(x) = \int_3^x \sin^2(4t)\ dt</md>.
+                    </p>
+                </statement>
+        
+            </task>
+            <task workspace="4in">
+                <statement>
+                    <p>
+                        Find the net area contained between the graph of <m>y = x^2 - x - 6</m> and the <m>x</m>-axis over the interval <m>[-2,4]</m>. Does your answer make sense based on what this graph looks like?
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <p component="b" workspace="1in">
+            Next, we'll move on to a worksheet addressing these topics.
+        </p>
+        <p component="a">
+            Next, we'll move on to a worksheet addressing these topics. 
+        </p>
+    </page>
+</handout>
+
+
+</section>

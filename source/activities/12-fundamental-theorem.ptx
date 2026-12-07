@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<worksheet component = "cur" xml:id = "wksht-fundamental-theorem" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <title>Fundamental Theorem of Calculus</title>
+
+    <introduction>
+        <p>
+            <ul>
+                <li><title>Dates</title>
+                    <p>Assigned Date: December 7, 2026</p>
+                    <p>Due Date: December 14, 2026</p>
+                </li>
+                <li><title>Objective</title>
+                    <p>
+                        In this assignment, you will explore different applications of the Fundamental Theorem of Calculus. This will get into both Part 1 (differentiating an integral) and Part 2 (computing integrals using antiderivatives) You will complete and turn in the entire worksheet to Canvas.
+                    </p>
+                </li>
+            </ul>
+        </p>
+    </introduction>
+
+<page>
+<paragraphs>
+    <title>Activity</title>
+       
+       <exercise workspace="1in">
+        <introduction>
+            <p>
+                Let <m>f(x)</m> be the function graphed below.
+            </p>
+            <image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="wksht-FTC-area">
+    <xi:include href="../../prefigure/wksht-FTC-area.xml" />
+  </prefigure>
+</image>
+        </introduction>
+        <task>
+            <statement>
+                <p>
+                    Compute <m>\displaystyle \int_7^{10} f(x)\ dx</m> and <m>\displaystyle \int_3^6 f(x)\ dx</m>
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    Define <m>\displaystyle g(x) = \int_1^x f(t)\ dt</m>. Find <m>g(0)</m>, <m>g(1)</m>, <m>g(3)</m>, and <m>g(5)</m>.
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    On what intervals within <m>[0,10]</m> is <m>g(x)</m> increasing? On what intervals is <m>g(x)</m> decreasing?
+                </p>
+            </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                    At which <m>x</m> values does <m>g(x)</m> have a local maximum?
+                </p>
+            </statement>
+        </task>
+
+       </exercise>
+
+</paragraphs>
+ </page>
+
+ <page>
+    <exercise workspace="2in">
+        <statement>
+            <p>
+                Let <m>h(x)</m> be defined by <md>
+                    h(x) = \int_{-1}^x \sqrt{1-t^2} \ dt
+                </md>. Find the equation of the tangent line to the graph of <m>h(x)</m> at <m>x=0</m>.
+                
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise workspace="1.5in">
+        <statement>
+            <p>
+                Find the area under the graph of <m>f(x) = x^2 + \sin(x)</m> over the interval <m>[0, \pi]</m>.
+            </p>
+        </statement>
+    </exercise>
+
+    <exercise workspace="2in">
+        <statement>
+            <p>
+                Show that the area under the graph of <m>\frac{1}{x}</m> from <m>x=r</m> to <m>x = 5r</m> is always the same no matter what the value of <m>r</m> is. Find the value of this area.
+            </p>
+        </statement>
+    </exercise>
+ </page>
+
+</worksheet>
