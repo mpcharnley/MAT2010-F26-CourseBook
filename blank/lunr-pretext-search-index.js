@@ -2923,7 +2923,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Week 15",
-  "body": " Week 15   This is an outline of the topics we covered in Week 15 of the semester, from December 7 to 11.    Monday 12\/7     Review the Fundamental Theorem of Calculus    Apply the theorem in a variety of scenarios.       The Fundamental Theorem of Calculus  What were the two parts of this theorem that we discussed last week?       Complete each of the following using the Fundamental Theorems of Calculus.     Find for .      Find the net area contained between the graph of and the -axis over the interval . Does your answer make sense based on what this graph looks like?       Next, we'll move on to a worksheet addressing these topics.    "
+  "body": " Week 15   This is an outline of the topics we covered in Week 15 of the semester, from December 7 to 11.    Monday 12\/7     Review the Fundamental Theorem of Calculus    Apply the theorem in a variety of scenarios.       The Fundamental Theorem of Calculus  What were the two parts of this theorem that we discussed last week?       Complete each of the following using the Fundamental Theorems of Calculus.     Find for .      Find the net area contained between the graph of and the -axis over the interval . Does your answer make sense based on what this graph looks like?       Next, we'll move on to a worksheet addressing these topics.     Tuesday 12\/8     Understand indefinite integrals as another definition of antiderivative.    Compute various indefinite integrals.    Solve net change problems using integrals.       Indefinite Integrals  We've been dealing a lot with antiderivatives lately, so we need a better way to notate them. This gives rise to the idea of the indefinite integral .     So, instead of saying antiderivative , we will often say indefinite integral and notate them using the integral notation with no bounds.      Compute each of the following                      Compute         Compute each of the following                      Compute .       Net Change  We discussed before how the second part of the FTC lets us talk about the net change in a function.       The amount of product from a chemical reaction in a mixture increases at a rate of for where is in minutes. How much of the product was added to the mixture between and minutes after the start of the reaction?      "
 },
 {
   "id": "notes-week-15-3-2",
@@ -2942,6 +2942,69 @@ var ptx_lunr_docs = [
   "number": "259",
   "title": "",
   "body": "  Complete each of the following using the Fundamental Theorems of Calculus.     Find for .      Find the net area contained between the graph of and the -axis over the interval . Does your answer make sense based on what this graph looks like?    "
+},
+{
+  "id": "notes-week-15-4-2",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-4-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Understand indefinite integrals as another definition of antiderivative.    Compute various indefinite integrals.    Solve net change problems using integrals.    "
+},
+{
+  "id": "notes-week-15-4-5-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-4-5-1",
+  "type": "Example",
+  "number": "260",
+  "title": "",
+  "body": "  Compute each of the following                 "
+},
+{
+  "id": "notes-week-15-4-6-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-4-6-1",
+  "type": "Example",
+  "number": "261",
+  "title": "",
+  "body": "  Compute    "
+},
+{
+  "id": "notes-week-15-4-7-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-4-7-1",
+  "type": "Example",
+  "number": "262",
+  "title": "",
+  "body": "  Compute each of the following                 "
+},
+{
+  "id": "notes-week-15-4-8-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-4-8-1",
+  "type": "Example",
+  "number": "263",
+  "title": "",
+  "body": "  Compute .   "
+},
+{
+  "id": "notes-week-15-4-10-1",
+  "level": "2",
+  "url": "notes-week-15.html#notes-week-15-4-10-1",
+  "type": "Example",
+  "number": "264",
+  "title": "",
+  "body": "  The amount of product from a chemical reaction in a mixture increases at a rate of for where is in minutes. How much of the product was added to the mixture between and minutes after the start of the reaction?   "
+},
+{
+  "id": "notes-week-16",
+  "level": "1",
+  "url": "notes-week-16.html",
+  "type": "Section",
+  "number": "",
+  "title": "Week 16",
+  "body": " Week 16   This is an outline of the topics we covered in Week 16 of the semester, from December 14 to December 18.   "
 },
 {
   "id": "wksht-sine-x-over-x",
@@ -3848,7 +3911,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "wksht-integral-riemann-sum.html#wksht-definite-int-sketch-one-fig",
   "type": "Figure",
-  "number": "327",
+  "number": "332",
   "title": "",
   "body": " Actual Area       f(x) = x^2 + 3*x       "
 },
@@ -3857,7 +3920,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "wksht-integral-riemann-sum.html#wksht-definite-int-sketch-two-fig",
   "type": "Figure",
-  "number": "328",
+  "number": "333",
   "title": "",
   "body": " 4 rectangles       f(x) = x^2 + 3*x       "
 },
@@ -3866,7 +3929,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "wksht-integral-riemann-sum.html#wksht-definite-int-sketch-three-fig",
   "type": "Figure",
-  "number": "329",
+  "number": "334",
   "title": "",
   "body": " 8 rectangles       f(x) = x^2 + 3*x       "
 },
@@ -3983,7 +4046,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-trig.html#handout-trig-2-3-2-2",
   "type": "Table",
-  "number": "331",
+  "number": "336",
   "title": "Special Angles of Trigonometric Functions",
   "body": " Special Angles of Trigonometric Functions                   Undefined       Undefined       "
 },
