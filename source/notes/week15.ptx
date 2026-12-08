@@ -76,5 +76,240 @@
     </page>
 </handout>
 
+<handout component="cur">
+    <title>Tuesday 12/8</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Understand indefinite integrals as another definition of antiderivative.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Compute various indefinite integrals.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Solve net change problems using integrals.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Indefinite Integrals</title>
+
+    <p component="b" workspace="4in">
+        We've been dealing a lot with antiderivatives lately, so we need a better way to notate them. This gives rise to the idea of the <em>indefinite integral</em>.
+    </p>
+    <p component="a">
+        We've been dealing a lot with antiderivatives lately, so we need a better way to notate them. This gives rise to the idea of the <em>indefinite integral</em>. Define indefinite integral as the family of antiderivatives. Relate this to the definite integral and how FTC 2 connects them.
+    </p>
+
+        </paragraphs>
+    </page>
+
+    <page>
+        <p component="b" workspace="4in">
+            So, instead of saying <q>antiderivative</q>, we will often say <q>indefinite integral</q> and notate them using the integral notation with no bounds.
+        </p>
+        <p component="a">
+            So, instead of saying <q>antiderivative</q>, we will often say <q>indefinite integral</q> and notate them using the integral notation with no bounds. Rules for indefinite integrals: sums, coefficients, need to refer to derivative rules.
+        </p>
+    </page>
+
+    <page>
+        <example workspace="2in">
+            <introduction>
+                <p>
+                    Compute each of the following
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \int x^4 + 3\sqrt{x} + \frac{1}{x^3} \ dx</m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \int \frac{1}{\cos^2(x)} + \frac{1}{1+x^2}\ dx</m>
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Compute <m>\displaystyle \int \frac{3}{x} - \sin(x)\ dx</m>
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="2in">
+            <introduction>
+                <p>
+                    Compute each of the following
+                </p>
+            </introduction>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \int \frac{s^3 + 4s^{3/2} - 2}{s^2}\ ds </m>
+                    </p>
+                </statement>
+        
+            </task>
+            <task>
+                <statement>
+                    <p>
+                        <m>\displaystyle \int (x^2 + 3)(5x^3 - 4x)\ dx</m>
+                    </p>
+                </statement>
+            </task>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    Compute <m>\displaystyle \int_1^4 \frac{3}{\sqrt{x}} + \sqrt{x}\ dx</m>.
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Net Change</title>
+            
+            <p component="b" workspace="4in">
+                We discussed before how the second part of the FTC lets us talk about the net change in a function.
+            </p>
+            <p component="a">
+                We discussed before how the second part of the FTC lets us talk about the net change in a function. Integrating the derivative gives the net change.
+            </p>
+        </paragraphs>
+    </page>
+
+    <page>
+        <example workspace="4in">
+            <statement>
+                <p>
+                    The amount of product from a chemical reaction in a mixture increases at a rate of <m>f(t) = \frac{t+1}{t^2}</m> for <m>t \gt 1</m> where <m>t</m> is in minutes. How much of the product was added to the mixture between <m>t=1</m> and <m>t=5</m> minutes after the start of the reaction?
+                </p>
+            </statement>
+        
+        </example>
+        
+    </page>
+
+</handout>
+
+<handout component="future">
+    <title>Wednesday 12/9</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Review for Exam 3.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Exam 3 Topics</title>
+
+     <p>
+        Exam 3 is on Friday, December 11. It covers the following topics.
+        <ul>
+            <li>
+                <p>
+                    Maximum and Minimum of functions (Section 4.1)
+                </p>
+            </li>
+            <li>
+                <p>
+                    Mean Value Theorem (Section 4.2)
+                </p>
+            </li>
+            <li>
+                <p>
+                    Increasing/Decreasing Functions and Concavity (Section 4.3)
+                </p>
+            </li>
+            <li>
+                <p>
+                    Graph Sketching (Section 4.3, 4.5)
+                </p>
+            </li>
+            <li>
+                <p>
+                    Applied Optimization (Section 4.7)
+                </p>
+            </li>
+            <li>
+                <p>
+                    Antiderivatives (Section 4.9)
+                </p>
+            </li>
+            <li>
+                <p>
+                    Areas under curves as sums of rectangles (Section 5.1)
+                </p>
+            </li>
+            <li>
+                <p>
+                    Definite Integrals to compute areas under curves (Section 5.2)
+                </p>
+            </li>
+            <li>
+                <p>
+                    The Fundamental Theorem of Calculus (Section 5.3)
+                </p>
+            </li>
+            <li>
+                <p>
+                    Indefinite Integrals and Net Change Problems (Section 5.4)
+                </p>
+            </li>
+        </ul>
+     </p>
+        </paragraphs>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Review Problems</title>
+            
+            <p>
+                Where do we want to start with the review?
+            </p>
+
+        </paragraphs>
+    </page>
+</handout>
+
+
 
 </section>

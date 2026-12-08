@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="notes-week-16" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Week 16</title>
+
+<introduction>
+    <p>
+        This is an outline of the topics we covered in Week 16 of the semester, from December 14 to December 18.
+    </p>
+</introduction>
+
+<handout component="future">
+    <title>Monday 12/14</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Preview of Integration Techniques.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Begin Review for Final Exam.
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Preview of What's Next</title>
+
+        <p component="b" workspace="4in">
+            We've seen how antiderivatives are harder because all we have are the standard formulas with no real way to combine them. What can we do for more complicated functions?
+        </p>
+        <p component="a">
+            We've seen how antiderivatives are harder because all we have are the standard formulas with no real way to combine them. What can we do for more complicated functions? Integration techniques. Take derivative rules and rewrite them as formulas that involve integrals. They aren't so much rules as techniques.
+        </p>
+
+        </paragraphs>
+    </page>
+    <page>
+        <paragraphs>
+            <title>Final Exam Information</title>
+            
+            <p>
+                The final exam is scheduled for Friday, December 18.
+                <ul>
+                    <li>
+                        <p>
+                            Location: 1109 Science Hall
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Time: 10:15 AM - 12:15 PM
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Arrive no later than 10 AM.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Bring your ID Card/One Card and whatever you want to write with.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            You must receive at least a 50% on the exam to pass the class.
+                        </p>
+                    </li>
+                </ul>
+            </p>
+        </paragraphs>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Final Exam Topics</title>
+            
+            <p>
+                We've covered a lot of ground this semester.
+                <ol>
+                    <li>
+                        <p>
+                            Chapter 2: Limits (Definition, indeterminate forms, asymptotes of functions, definition of derivative)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Chapter 3: Derivatives (Short cut rules, Product and Quotient, Chain Rule, Implicit Differentiation, Related Rates)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Chapter 4: Applications of Derivatives (L'Hospital, Graph Sketching, Optimization)
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Chapter 5: Integrals (Area under curves, FTC, Definite and Indefinite Integrals, Net Change)
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </paragraphs>
+    </page>
+
+    <page>
+        <paragraphs>
+            <title>Review</title>
+            
+            <p>
+                Where do we want to start?
+            </p>
+
+        </paragraphs>
+    </page>
+</handout>
+
+
+<handout component="future">
+    <title>Tuesday 12/15</title>
+    <objectives>
+        <ul>
+            <li>
+                <p>
+                    Continue Reviewing for Final Exam
+                </p>
+            </li>
+        </ul>
+    </objectives>
+    <page>
+        <paragraphs>
+            <title>Review</title>
+
+        <p>
+            What's next?
+        </p>
+
+        </paragraphs>
+    </page>
+</handout>
+
+
+</section>
