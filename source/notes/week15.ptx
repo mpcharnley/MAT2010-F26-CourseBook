@@ -225,7 +225,7 @@
 
 </handout>
 
-<handout component="future">
+<handout component="cur">
     <title>Wednesday 12/9</title>
     <objectives>
         <ul>
@@ -295,6 +295,12 @@
             </li>
         </ul>
      </p>
+     <p component="b" workspace="1in">
+        <nbsp />
+     </p>
+     <p component="a">
+        
+     </p>
         </paragraphs>
     </page>
 
@@ -304,6 +310,12 @@
             
             <p>
                 Where do we want to start with the review?
+            </p>
+            <p component="b" workspace="1in">
+                <nbsp />
+            </p>
+            <p component="a">
+                
             </p>
 
         </paragraphs>
