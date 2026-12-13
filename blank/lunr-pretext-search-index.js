@@ -3013,7 +3013,34 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "",
   "title": "Week 16",
-  "body": " Week 16   This is an outline of the topics we covered in Week 16 of the semester, from December 14 to December 18.   "
+  "body": " Week 16   This is an outline of the topics we covered in Week 16 of the semester, from December 14 to December 18.    Monday 12\/14     Preview of Integration Techniques.    Begin Review for Final Exam.       Preview of What's Next  We've seen how antiderivatives are harder because all we have are the standard formulas with no real way to combine them. What can we do for more complicated functions?      Final Exam Information  The final exam is scheduled for Friday, December 18.   Location: 1109 Science Hall    Time: 10:15 AM - 12:15 PM    Arrive no later than 10 AM.    Bring your ID Card\/One Card and whatever you want to write with.    You must receive at least a 50% on the exam to pass the class.            Final Exam Topics  We've covered a lot of ground this semester.   Chapter 2: Limits (Definition, indeterminate forms, asymptotes of functions, definition of derivative)    Chapter 3: Derivatives (Short cut rules, Product and Quotient, Chain Rule, Implicit Differentiation, Related Rates)    Chapter 4: Applications of Derivatives (L'Hospital, Graph Sketching, Optimization)    Chapter 5: Integrals (Area under curves, FTC, Definite and Indefinite Integrals, Net Change)             You are designing a poster to be displayed. Rules state that the poster must have a 2 white margin on the top and bottom, and a 1 white margin on the left and right sides. The printed area of the poster must be 50 . Find the dimensions (width and height) of the printed area to minimize the area of the entire poster once the margin is included. In the image below, the shaded area is the printed area of the poster.        h  w  h  w   1   1   1   1   2   2   2   2     h+4     h+4     w+2     w+2            Let be defined by the graph given below.     f1(x) = (x-2)^2 - 1  f2(x) = 3*cos(pi*(x-7)\/2)           Define , where is defined for .     Compute .      On what intervals is increasing?       On what intervals is concave down?        Review  Where do we want to start?        "
+},
+{
+  "id": "notes-week-16-3-2",
+  "level": "2",
+  "url": "notes-week-16.html#notes-week-16-3-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Preview of Integration Techniques.    Begin Review for Final Exam.    "
+},
+{
+  "id": "notes-week-16-3-6-1",
+  "level": "2",
+  "url": "notes-week-16.html#notes-week-16-3-6-1",
+  "type": "Example",
+  "number": "265",
+  "title": "",
+  "body": "  You are designing a poster to be displayed. Rules state that the poster must have a 2 white margin on the top and bottom, and a 1 white margin on the left and right sides. The printed area of the poster must be 50 . Find the dimensions (width and height) of the printed area to minimize the area of the entire poster once the margin is included. In the image below, the shaded area is the printed area of the poster.        h  w  h  w   1   1   1   1   2   2   2   2     h+4     h+4     w+2     w+2       "
+},
+{
+  "id": "notes-week-16-3-7-1",
+  "level": "2",
+  "url": "notes-week-16.html#notes-week-16-3-7-1",
+  "type": "Example",
+  "number": "266",
+  "title": "",
+  "body": "  Let be defined by the graph given below.     f1(x) = (x-2)^2 - 1  f2(x) = 3*cos(pi*(x-7)\/2)           Define , where is defined for .     Compute .      On what intervals is increasing?       On what intervals is concave down?    "
 },
 {
   "id": "wksht-sine-x-over-x",
@@ -3920,7 +3947,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "wksht-integral-riemann-sum.html#wksht-definite-int-sketch-one-fig",
   "type": "Figure",
-  "number": "332",
+  "number": "334",
   "title": "",
   "body": " Actual Area       f(x) = x^2 + 3*x       "
 },
@@ -3929,7 +3956,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "wksht-integral-riemann-sum.html#wksht-definite-int-sketch-two-fig",
   "type": "Figure",
-  "number": "333",
+  "number": "335",
   "title": "",
   "body": " 4 rectangles       f(x) = x^2 + 3*x       "
 },
@@ -3938,7 +3965,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "wksht-integral-riemann-sum.html#wksht-definite-int-sketch-three-fig",
   "type": "Figure",
-  "number": "334",
+  "number": "336",
   "title": "",
   "body": " 8 rectangles       f(x) = x^2 + 3*x       "
 },
@@ -4055,9 +4082,18 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "handout-trig.html#handout-trig-2-3-2-2",
   "type": "Table",
-  "number": "336",
+  "number": "338",
   "title": "Special Angles of Trigonometric Functions",
   "body": " Special Angles of Trigonometric Functions                   Undefined       Undefined       "
+},
+{
+  "id": "handout-deriv",
+  "level": "1",
+  "url": "handout-deriv.html",
+  "type": "Handout",
+  "number": "",
+  "title": "Derivative Facts to Know",
+  "body": " Derivative Facts to Know    Definition of the Derivative  For a function , the derivative, computes the slope of the tangent line to the graph of at any given point. .    Derivative Formulas      Powers of       Exponential Functions       Sine       Cosine         Tangent       Secant       Cotangent       Cosecant           Derivative Combination Rules     Addition and Subtraction          Constant Multiples          Product Rule          Quotient Rule          Chain Rule               Implicit Differentiation  For an equation that is given in terms of mixed variables and , can find by differentiating the entire equation. Every time a derivative falls on , you get a multiplied to that term by the chain rule.    Derivative Formulas of Inverse Functions     Natural Logarithm       Other Logarithms       Other Exponentials       Inverse Sine       Inverse Tangent       Inverse Secant       Cofunction Relations                Linear Approximation  For a function the linear approximation to near is the tangent line to the graph of at : .    "
 },
 {
   "id": "homework",
