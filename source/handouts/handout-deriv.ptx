@@ -1,12 +1,208 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<handout>
+<handout xml:id = "handout-deriv" xmlns:xi="http://www.w3.org/2001/XInclude">
 <title>Derivative Facts to Know</title>
 
   <page>
-    <p workspace="1in">
-      A first paragraph with some space for notes below it.
-    </p>
+<paragraphs>
+  <title>Definition of the Derivative</title>
+  
+  <p>
+    For a function <m>f(x)</m>, the derivative, <m>f'(x)</m> computes the slope of the tangent line to the graph of <m>f(x)</m> at any given point.
+    <md>
+      f'(x) = \lim_{h\rightarrow 0} \frac{f(x+h) - f(x)}{h} = \lim_{a\rightarrow x} \frac{f(x) - f(a)}{x-a}
+    </md>.
+    
+  </p>
+</paragraphs>
 
+<paragraphs>
+  <title>Derivative Formulas</title>
+  <p>
+    <sidebyside widths="45% 50%">
+    <dl width="narrow">
+      <li>
+        <title>Powers of <m>x</m></title>
+        <p>
+           <m>\displaystyle \frac{d}{dx}\left(x^n\right) = nx^{n-1} </m>
+        </p>
+      </li>
+      <li>
+        <title>Exponential Functions</title>
+        <p>
+          <m>\displaystyle \frac{d}{dx}\left(e^x\right) = e^x</m>
+        </p>
+      </li>
+      <li>
+        <title>Sine</title>
+        <p>
+          <m>\displaystyle \frac{d}{dx}\left(\sin(x)\right) = \cos(x)</m>
+        </p>
+      </li>
+      <li>
+        <title>Cosine</title>
+        <p>
+          <m>\displaystyle \frac{d}{dx}\left(\cos(x)\right) = -\sin(x)</m>
+        </p>
+      </li>
+      </dl>
+      <dl width="narrow">
+      <li>
+        <title>Tangent</title>
+        <p>
+          <m>\displaystyle \frac{d}{dx}\left(\tan(x)\right) = \sec^2(x)</m>
+        </p>
+      </li>
+      <li>
+        <title>Secant</title>
+        <p>
+          <m>\displaystyle \frac{d}{dx}\left(\sec(x) \right) = \sec(x)\tan(x)</m>
+        </p>
+      </li>
+      <li>
+        <title>Cotangent</title>
+        <p>
+          <m>\displaystyle \frac{d}{dx}\left(\cot(x)\right) = -\csc^2(x)</m>
+        </p>
+      </li>
+      <li>
+        <title>Cosecant</title>
+        <p>
+          <m>\displaystyle \frac{d}{dx}\left(\csc(x)\right) = -\csc(x)\cot(x)</m>
+        </p>
+      </li>
+    </dl>
+    </sidebyside>
+  </p>
+</paragraphs>
+
+<paragraphs>
+  <title>Derivative Combination Rules</title>
+  <p>
+    <dl>
+      <li>
+        <title>Addition and Subtraction</title>
+        <p>
+           <m>\displaystyle \frac{d}{dx}\left(f(x) + g(x)\right) = \frac{d}{dx}\left(f(x)\right) + \frac{d}{dx}\left(g(x)\right)</m>
+        </p>
+        <p>
+          <m>\displaystyle \left(f(x) + g(x)\right)' = f'(x) + g'(x)</m>
+        </p>
+      </li>
+      <li>
+        <title>Constant Multiples</title>
+        <p>
+          <m>\displaystyle \frac{d}{dx}\left(cf(x)\right) = c\frac{d}{dx}\left(f(x)\right)</m>
+        </p>
+        <p>
+          <m>\displaystyle (cf(x))' = cf'(x)</m>
+        </p>
+      </li>
+      <li>
+        <title>Product Rule</title>
+        <p>
+          <m>\displaystyle \frac{d}{dx}\left(f(x)g(x) \right) = \frac{d}{dx}(f(x))g(x) + f(x)\frac{d}{dx}\left(g(x)\right) </m>
+        </p>
+        <p>
+          <m>\displaystyle \left(f(x)g(x) \right)' = f'(x)g(x) + f(x)g'(x)</m>
+        </p>
+      </li>
+      <li>
+        <title>Quotient Rule</title>
+        <p>
+          <m>\displaystyle \frac{d}{dx}\left(\frac{f(x)}{g(x)} \right) = \frac{g(x)\frac{d}{dx}(f(x)) - f(x)\frac{d}{dx}(g(x))}{(g(x))^2} </m>
+        </p>
+        <p>
+          <m>\displaystyle \left(\frac{f(x)}{g(x)}\right)' = \frac{g(x)f'(x) - f(x)g'(x)}{g(x)^2}</m>
+        </p>
+      </li>
+      <li>
+        <title>Chain Rule</title>
+        <p>
+          <m>\displaystyle \frac{d}{dx}\left(f(g(x))\right) = \frac{d}{dx}(f)\mid_{g(x)} \frac{d}{dx}(g)\mid_x</m>
+        </p>
+        <p>
+          <m>\displaystyle (f(g(x)))' = f'(g(x))g'(x)</m>
+        </p>
+      </li>
+    </dl>
+  </p>
+  
+</paragraphs>
+  </page>
+
+  <page>
+    <paragraphs>
+      <title>Implicit Differentiation</title>
+      <p>
+        For an equation that is given in terms of mixed variables <m>x</m> and <m>y</m>, can find <m>\frac{dy}{dx}</m> by differentiating the entire equation. Every time a derivative falls on <m>y</m>, you get a <m>\frac{dy}{dx}</m> multiplied to that term by the chain rule.
+      </p>
+    </paragraphs>
+
+  <paragraphs>
+    <title>Derivative Formulas of Inverse Functions</title>
+    <p>
+      <dl width="narrow">
+        <li>
+          <title>Natural Logarithm</title>
+          <p>
+            <m>\displaystyle \frac{d}{dx}\left(\ln(x)\right) = \frac{1}{x}</m>
+          </p>
+        </li>
+        <li>
+          <title>Other Logarithms</title>
+          <p>
+            <m>\displaystyle \frac{d}{dx}\left(\log_b(x)\right) = \frac{1}{\ln(b)} \frac{1}{x}</m>
+          </p>
+        </li>
+        <li>
+          <title>Other Exponentials</title>
+          <p>
+            <m>\displaystyle \frac{d}{dx}\left(b^x\right) = \ln(b) b^x</m>
+          </p>
+        </li>
+        <li>
+          <title>Inverse Sine</title>
+          <p>
+            <m>\displaystyle \frac{d}{dx}\left(\sin^{-1}(x)\right) = \frac{1}{\sqrt{1-x^2}} </m>
+          </p>
+        </li>
+        <li>
+          <title>Inverse Tangent</title>
+          <p>
+            <m>\displaystyle \frac{d}{dx}\left(\tan^{-1}(x)\right) = \frac{1}{1+x^2}</m>
+          </p>
+        </li>
+        <li>
+          <title>Inverse Secant</title>
+          <p>
+            <m>\displaystyle \frac{d}{dx}\left(\sec^{-1}(x)\right) = \frac{1}{x\sqrt{x^2 - 1}}</m>
+          </p>
+        </li>
+        <li>
+          <title>Cofunction Relations</title>
+          <p>
+            <m>\displaystyle \frac{d}{dx}\left(\cos^{-1}(x)\right) = -\frac{1}{\sqrt{1-x^2}}</m>
+          </p>
+          <p>
+            <m>\displaystyle \frac{d}{dx}\left(\cot^{-1}(x)\right) = -\frac{1}{1+x^2}</m>
+          </p>
+          <p>
+            <m>\displaystyle \frac{d}{dx}\left(\csc^{-1}(x)\right) = -\frac{1}{x\sqrt{x^2-1}}</m>
+          </p>
+        </li>
+      </dl>
+    </p>
+  </paragraphs>
+<paragraphs>
+  <title>Linear Approximation</title>
+  <p>
+    For a function <m>f(x)</m> the linear approximation to <m>f(x)</m> near <m>x=a</m> is the tangent line to the graph of <m>f(x)</m> at <m>x=a</m>:
+    <md>
+      L(x) = f(a) + f'(a)(x-a)
+    </md>.
+    
+  </p>
+</paragraphs>
   </page>
 </handout>

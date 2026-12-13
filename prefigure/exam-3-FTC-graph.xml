@@ -1,0 +1,19 @@
+<diagram xmlns="https://prefigure.org" dimensions="(700,300)" margins="5">
+  <definition> f1(x) = (x-2)^2 - 1 </definition>
+  <definition> f2(x) = 3*cos(pi*(x-7)/2) </definition>
+  <coordinates bbox="[-1,-4,12,4]">
+    <grid-axes xlabel="x" ylabel="y" spacings="((-1, 1, 12), (-5, 1, 6))"/>
+    <polygon points="((2, -1), (4, -1), (5,0), (6, 3), (7,3))" stroke="blue" thickness="2"/>
+    <graph function="f1" domain="(0,2)" />
+    <graph function="f2" domain="(7,12)" />
+  </coordinates>
+</diagram>
+
+<!-- include as 
+<image width="60%">
+  <prefigure xmlns="https://prefigure.org"
+             label="wksht-graphing-lines-inter">
+    <xi:include href="../../prefigure/test-diagram.xml" />
+  </prefigure>
+</image>
+-->
